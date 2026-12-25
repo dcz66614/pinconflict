@@ -1,0 +1,204 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx,booktabs,hyperref}
+\emergencystretch=3em
+\title{PinConflict: exact required dependency pins often contradict declared game versions on Modrinth}
+\author{PinConflict measurement note}
+\date{25 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+A Modrinth mod version can exact-pin a required dependency version
+(required dependency with a non-null version id).
+We census the 15,000 most-downloaded mods (of 81,288) on 2026-12-25 and
+check, for each project's latest version, whether every formal Minecraft
+release the source declares is also declared by the pinned dependency,
+requiring a shared loader. Only 638 projects have an eligible exact pin;
+of those, 147 (23.04\%) have at least one declaration conflict: 112 partial
+(some declared releases uncovered) and 35 total (none covered, 5.49\%).
+The headline is dominated by older and Fabric-ecosystem declarations:
+2023 source versions conflict at 52.82\% (75/142) versus 13.49\% (58/430)
+for 2025-or-later sources, single-common-loader fabric projects at 34.87\% (106/304) versus
+neoforge 8.11\% (12/148), and 80 of 180 conflict edges pin fabric-api.
+Excluding fabric-api edges leaves 14.55\% (78/536, denominator drops
+projects whose only eligible pin is fabric-api; keeping the 638 denominator
+as non-conflict gives 12.23\%, 78/638); excluding stale-tag partials leaves
+13.32\% (85/638); excluding both (independent tags; stale-only partials reclassified
+non-conflict, not dropped) leaves 10.82\% (58/536; keep-denominator
+9.09\%, 58/638); one-edge-per-source (first eligible) gives 21.47\% (137/638). This is a declaration inconsistency
+measurement only: it does not show the game crashes, that the dependency
+cannot run untagged, or that no other dependency version fits.
+\end{abstract}
+
+\section{Problem}
+Players and pack maintainers pick a mod version advertised for their
+Minecraft release and loader. If that version exact-pins a required
+dependency, the resolver must install that one dependency version. When
+the pinned version does not declare the player's game release, the two
+declarations contradict each other, whatever the runtime outcome.
+Modrinth's API exposes exactly the fields needed to audit this
+\cite{modrinth-version}: dependencies with nullable \texttt{version\_id}
+and \texttt{dependency\_type}, plus separate \texttt{game\_versions} and
+\texttt{loaders} lists. Resolvers such as packwiz manage Modrinth mods for a pack's Minecraft
+version and loader \cite{packwiz}; we instead measure
+how often the exact pin itself is declaration-inconsistent, and ship an
+auditor CLI (\texttt{pin-conflict}, exit 1 on conflict, 0 no conflict,
+2 on fetch failure or not-a-mod/invalid input; \texttt{--version-id}
+checks a specific listed version).
+
+\section{Method}
+Pilot first: five download-rank offsets (0, 1000, 10000, 20000, 30000)
+$\times$ 100 projects reproduced the pre-check magnitude (26 exact pins;
+19 eligible projects; 4 conflict projects across $\ge$3 authors including
+2025--2026 releases), passing the frozen GO gate. Definitions were then
+frozen (SPEC\_FREEZE.md) before the census.
+
+Frame: search \texttt{project\_type=mod}, \texttt{index=downloads},
+census of the top 15,000 projects, one source version per project (the
+search hit's \texttt{latest\_version}). An edge is an exact required pin.
+It is eligible when source and pinned versions are listed, the dependency
+project is a mod, they share at least one loader, and the source declares
+at least one formal release (game-version tag \texttt{version\_type=
+release}; 105 such versions). \emph{Partial} conflict: some source formal
+releases are absent from the pin's declared versions and some are shared.
+\emph{Total}: none shared. Headline is project-level; edge-level is
+secondary. This is a census of the frame, so no sampling interval is
+reported; author-cluster descriptive SE is 2.24 percentage points
+(494 author clusters). A manual audit of 60 random eligible projects
+(seed 9303, single annotator, per-case notes) agreed 60/60
+(45 no-conflict, 10 partial, 5 total).
+
+\section{Results}
+Of 15,000 projects, 14,362 have no eligible exact pin: exact pinning is
+rare. The eligible denominator is 638 projects with 888 eligible edges
+(of 953 exact pins; 53 excluded for no common loader, 9 dependency not a
+mod, 1 unlisted, 1 missing dependency version, 1 no formal source
+version). Conflict projects: 147/638 = 23.04\%; partial 112, total
+35 (5.49\%). Edge level: 180/888 = 20.27\% (138 partial, 42 total).
+Downloads-weighted conflict share is 20.82\%.
+
+\begin{figure}[t]
+\centering\includegraphics[width=\textwidth]{../figures/fig1.pdf}
+\caption{Conflict share by source-version year and by single common
+loader only (loaders with $\ge$20 eligible projects; 40 multi-loader
+projects excluded from the loader panel). Counts are conflict/eligible
+projects from summary.json.}
+\end{figure}
+
+Decomposition is the story (Figure 1, Table 1). By source year, 2023
+versions conflict at 52.82\% (75/142) while 2026 versions conflict at
+13.37\% (50/374); recent (2025+) sources are 13.49\% (58/430), with
+total conflicts 6.51\% (28/430). By single common loader only (40 multi-loader projects excluded; the
+earlier alphabetical first-loader grouping is withdrawn as a unit error),
+fabric is 34.87\% (106/304), forge 9.35\% (13/139), neoforge 8.11\%
+(12/148). Non-exclusive any-common-loader subgroups (eligible counts sum
+above 638) are in summary.json: fabric 35.61\% (120/337), quilt 41.67\%
+(15/36, mostly fabric+quilt), forge 10.76\% (17/158), neoforge 10.84\%
+(18/166).
+By rank band the rate is comparatively flat outside the tiny top-100
+eligible set (2 projects): 23.81\% (5/21) at ranks 101--1000, 27.78\%
+(40/144) at 1001--5000, 21.44\% (101/471) at 5001--15000.
+Concentration: fabric-api is the pinned dependency in 80 of 180 conflict
+edges, cloth-config in 11; conflict sources span 115 authors, the
+largest contributing 10 projects. Most conflict edges miss exactly one
+formal release (99/180); the maximum is 27.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lrrr}
+\toprule
+Calibre & Eligible & Conflict & \% \\
+\midrule
+Headline (partial or total) & 638 & 147 & 23.04 \\
+Total only & 638 & 35 & 5.49 \\
+Exclude stale-tag partials & 638 & 85 & 13.32 \\
+Exclude fabric-api edges (drop denom.) & 536 & 78 & 14.55 \\
+Exclude fabric-api (keep denom.) & 638 & 78 & 12.23 \\
+Exclude stale + fabric-api & 536 & 58 & 10.82 \\
+Exclude stale + fabric-api (keep denom.) & 638 & 58 & 9.09 \\
+One edge per source (first) & 638 & 137 & 21.47 \\
+Recent sources (2025+) & 430 & 58 & 13.49 \\
+Pre-2025 sources & 208 & 89 & 42.79 \\
+\bottomrule
+\end{tabular}
+\caption{Headline and sensitivities (project level).}
+\end{table}
+
+Sensitivities (Table 1, all project-level; denominators stated per row):
+total-only is 5.49\%. Removing partials whose missing releases are all
+older than every shared release (stale tags, 72 edges) leaves 13.32\%
+(85/638). Removing fabric-api edges leaves 14.55\% (78/536) when projects
+whose only eligible pin is fabric-api leave the denominator, and 12.23\%
+(78/638) when they stay as non-conflict; the two are different units and
+must not be compared as one series. Excluding both stale-tag partials and
+fabric-api edges (tags assigned independently, so neither exclusion
+silently adds back the other) leaves 10.82\% (58/536), where stale-only
+partials are reclassified as non-conflict rather than dropped from the
+denominator (dropping them would filter on the outcome); keeping all 638
+projects gives 9.09\% (58/638). The frozen
+one-edge-per-source sensitivity (first eligible edge) is 21.47\%
+(137/638), so multi-pin projects do not drive the headline. The frozen
+exclude-same-team sensitivity is vacuous (0 same-team eligible edges;
+team ids are per-project) and is reported as such in summary.json rather
+than as evidence; downloads-weighted share is 20.82\%. The phenomenon is therefore not only stale tags
+and not only fabric-api, but both inflate the headline materially, and
+we report them alongside it rather than instead of it.
+
+Examples: indium (rank 54, 2025-02-25) declares 1.20.1/1.20.5/1.20.6
+and pins sodium mc1.20.1-0.5.11 (partial; CLI live check reproduces
+exit 1). signpost (2026-10-04) declares 26.3 and pins a fabric-api
+1.21.1 build (total). advancements-search (2026-12-08) declares
+26.4/26.4.1 and pins a fabric-language-kotlin build declaring neither
+(total). Recent total conflicts are not only legacy residue: 28 of all 35 total
+conflicts (80.0\%) are 2025+ sources, even though the recent conflict
+rate is lower---recent conflicts are disproportionately total rather
+than partial (partial 30/430 = 6.98\% versus pre-2025 82/208 = 39.42\%).
+
+\section{Discussion}
+Why exact pins conflict is plausibly mundane. Authors tag a source
+version for every release they believe it supports, then pin the
+dependency build they tested. Library projects such as fabric-api
+publish per-release builds, so a pin frozen at test time covers one
+release while the source claim spans several; 99 of 180 conflict edges
+miss exactly one formal release, consistent with claim-span exceeding
+pin-span by one step. The 2023 spike coincides with the 1.20/1.20.1
+transition in the audit cases (fabric-api 0.86.1+1.20.1 pinned by
+sources also claiming 1.20), and the lower neoforge rate coincides with
+single-release 1.21.1 pinning in the audit sample. These are
+interpretations of the decomposition, not measured causes. For
+maintainers the actionable unit is the publish-time check; for
+resolvers, a conflict flag on the exact pin is more informative than
+silently substituting a different dependency version, because the pin
+may encode a tested combination. For the platform, the same validation
+could run server-side when a version is created, since all inputs are
+already in the version object.
+
+\section{Limitations}
+Declaration inconsistency is not runtime failure: a dependency may run
+fine on an untagged release, and another version of it may fit; we did
+not launch the game. Loaders and game versions are separate API lists,
+so joint loader$\times$version tagging is unobservable: a missing formal
+release might belong to a different loader variant of the source. The
+shared-loader requirement mitigates but cannot eliminate this. Only the
+latest version per project and the top-15,000 download frame are
+measured; older versions and the long tail (81,288 mods total) may
+differ. Exact pins are rare (638/15,000 eligible), so the headline is a
+conditional rate among pinning projects, not among all mods: unconditionally
+147/15,000 = 0.98\% of frame projects conflict. Novelty search was
+targeted, not systematic.
+
+\section{Conclusion}
+Among Modrinth mods that exact-pin a required dependency, declaration
+conflicts are common (23.04\%), concentrated in 2023-era and Fabric
+declarations, and still present in recent releases (13.49\%, total
+6.51\%). The fix is cheap at publish time: validate that a pinned
+dependency declares every formal release the source claims, or narrow
+the source claim. \texttt{pin-conflict} performs exactly that check.
+
+\begin{thebibliography}{9}
+\bibitem{modrinth-version} Modrinth API documentation, ``Get a version'',
+\url{https://docs.modrinth.com/api/operations/getversion} (read 2026-12-25).
+\bibitem{packwiz} packwiz, official documentation and source,
+\url{https://packwiz.infra.link/} (read 2026-12-25).
+\end{thebibliography}
+\end{document}

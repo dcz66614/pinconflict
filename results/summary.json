@@ -1,0 +1,698 @@
+{
+ "frame": {
+  "total_hits": 81288,
+  "census_n": 15000,
+  "fetched_at_utc": "2026-12-25T01:30:31.497891+00:00",
+  "rows_sha256": "75746fca7f3b489f779ea8604479039dd9e54d0f2d37cae382652456b390de36",
+  "formal_game_versions_n": 105
+ },
+ "pilot": {
+  "n": 500,
+  "exact_pins": 26,
+  "eligible_projects": 19,
+  "conflict_projects": 4
+ },
+ "composition_projects": {
+  "no_eligible_pin": 14362,
+  "eligible_no_conflict": 491,
+  "conflict_partial": 112,
+  "conflict_total": 35
+ },
+ "headline": {
+  "eligible_projects": 638,
+  "conflict_projects": 147,
+  "pct": 23.04,
+  "partial_projects": 112,
+  "total_projects": 35,
+  "total_only_pct": 5.49,
+  "team_id_note": "Modrinth team ids are per-project here; author clustering used",
+  "author_clusters": 494,
+  "author_cluster_se_pct": 2.24
+ },
+ "edges": {
+  "exact_pins": 953,
+  "eligible": 888,
+  "conflict": 180,
+  "conflict_pct": 20.27,
+  "classes": {
+   "eligible_no_conflict": 708,
+   "conflict_partial": 138,
+   "excluded_no_common_loader": 53,
+   "conflict_total": 42,
+   "excluded_dep_not_mod": 9,
+   "excluded_dep_version_missing": 1,
+   "excluded_unlisted": 1,
+   "excluded_no_formal_source_version": 1
+  }
+ },
+ "recent_2025plus": {
+  "eligible": 430,
+  "conflict": 58,
+  "pct": 13.49
+ },
+ "pre_2025": {
+  "eligible": 208,
+  "conflict": 89,
+  "pct": 42.79
+ },
+ "by_rank_band": {
+  "1-100": {
+   "eligible": 2,
+   "conflict": 1,
+   "pct": 50.0
+  },
+  "101-1000": {
+   "eligible": 21,
+   "conflict": 5,
+   "pct": 23.81
+  },
+  "1001-5000": {
+   "eligible": 144,
+   "conflict": 40,
+   "pct": 27.78
+  },
+  "5001-15000": {
+   "eligible": 471,
+   "conflict": 101,
+   "pct": 21.44
+  }
+ },
+ "by_source_year": {
+  "2022": {
+   "eligible": 34,
+   "conflict": 9,
+   "pct": 26.47
+  },
+  "2023": {
+   "eligible": 142,
+   "conflict": 75,
+   "pct": 52.82
+  },
+  "2024": {
+   "eligible": 32,
+   "conflict": 5,
+   "pct": 15.62
+  },
+  "2025": {
+   "eligible": 56,
+   "conflict": 8,
+   "pct": 14.29
+  },
+  "2026": {
+   "eligible": 374,
+   "conflict": 50,
+   "pct": 13.37
+  }
+ },
+ "sensitivities": {
+  "total_only_pct": 5.49,
+  "exclude_stale_tag_partial": {
+   "conflict_projects": 85,
+   "pct": 13.32,
+   "stale_only_edges": 72,
+   "eligible_projects": 638
+  },
+  "exclude_same_team": {
+   "conflict_projects": 147,
+   "pct": 23.04,
+   "same_team_eligible_edges": 0,
+   "eligible_projects": 638,
+   "note": "vacuous: 0 same-team eligible edges (team ids are per-project); author clustering reported instead"
+  },
+  "downloads_weighted_pct": 20.82,
+  "exclude_fabric_api_edges": {
+   "eligible": 536,
+   "conflict": 78,
+   "pct": 14.55
+  },
+  "one_edge_per_source_first": {
+   "eligible_projects": 638,
+   "conflict_projects": 137,
+   "pct": 21.47
+  },
+  "exclude_stale_and_fabric_api": {
+   "eligible_projects": 536,
+   "conflict_projects": 58,
+   "pct": 10.82
+  },
+  "exclude_stale_and_fabric_api_keep_denominator": {
+   "eligible_projects": 638,
+   "conflict_projects": 58,
+   "pct": 9.09
+  },
+  "exclude_fabric_api_keep_denominator": {
+   "eligible_projects": 638,
+   "conflict_projects": 78,
+   "pct": 12.23,
+   "note": "projects whose only eligible pin is fabric-api stay in denominator as non-conflict; contrast drop-denominator variant"
+  }
+ },
+ "concentration": {
+  "top_dep_projects_in_conflict_edges": [
+   [
+    "fabric-api",
+    80
+   ],
+   [
+    "cloth-config",
+    11
+   ],
+   [
+    "modmenu",
+    6
+   ],
+   [
+    "sodium",
+    5
+   ],
+   [
+    "fabric-language-kotlin",
+    5
+   ],
+   [
+    "fabric-seasons",
+    4
+   ],
+   [
+    "origins",
+    4
+   ],
+   [
+    "geckolib",
+    3
+   ],
+   [
+    "simple-voice-chat",
+    3
+   ],
+   [
+    "trinkets",
+    3
+   ]
+  ],
+  "conflict_source_projects": 147,
+  "conflict_authors": 115,
+  "largest_author_conflict_projects": 10
+ },
+ "missing_count_distribution": {
+  "2": 33,
+  "6": 5,
+  "1": 99,
+  "3": 10,
+  "5": 10,
+  "7": 3,
+  "27": 1,
+  "10": 9,
+  "4": 9,
+  "26": 1
+ },
+ "examples_conflict": [
+  {
+   "slug": "indium",
+   "rank": 54,
+   "date": "2025-02-25T22:48:55.052967Z",
+   "edges": [
+    {
+     "dep_slug": "sodium",
+     "dep_version_number": "mc1.20.1-0.5.11",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.20.5",
+      "1.20.6"
+     ],
+     "shared_formal": [
+      "1.20.1"
+     ],
+     "common_loaders": [
+      "fabric",
+      "quilt"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fabric-seasons-delight-compat",
+   "rank": 578,
+   "date": "2023-05-11T18:59:38.947284Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-seasons",
+     "dep_version_number": "2.2.1+1.19",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.19.3",
+      "1.19.4",
+      "1.20.1",
+      "1.20.2",
+      "1.20.4",
+      "1.21.1"
+     ],
+     "shared_formal": [
+      "1.19.2"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "farmers-delight-fabric",
+   "rank": 597,
+   "date": "2023-12-08T13:30:28.735014Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-api",
+     "dep_version_number": "0.85.0+1.20.1",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.20"
+     ],
+     "shared_formal": [
+      "1.20.1"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dawn",
+   "rank": 601,
+   "date": "2023-06-23T10:27:49.615102Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-api",
+     "dep_version_number": "0.86.1+1.20.1",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.20",
+      "1.20.2"
+     ],
+     "shared_formal": [
+      "1.20.1"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "better-trim-tooltips",
+   "rank": 825,
+   "date": "2023-06-11T04:10:04.566048Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-api",
+     "dep_version_number": "0.85.0+1.19.4",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.20",
+      "1.20.1",
+      "1.20.2"
+     ],
+     "shared_formal": [
+      "1.19.4"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "dusty-decorations",
+   "rank": 920,
+   "date": "2026-10-23T14:34:51.361337Z",
+   "edges": [
+    {
+     "dep_slug": "geckolib",
+     "dep_version_number": "4.9.3",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.21"
+     ],
+     "shared_formal": [
+      "1.21.1"
+     ],
+     "common_loaders": [
+      "neoforge"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "cosmetic-armor",
+   "rank": 1074,
+   "date": "2023-07-16T01:03:42.661375Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-api",
+     "dep_version_number": "0.86.1+1.20.1",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.20"
+     ],
+     "shared_formal": [
+      "1.20.1"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fabric-seasons-terralith-compat",
+   "rank": 1140,
+   "date": "2023-04-18T19:24:19.458448Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-seasons",
+     "dep_version_number": "2.2.1+1.19",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.19.3",
+      "1.19.4",
+      "1.20.1",
+      "1.20.2",
+      "1.20.4",
+      "1.21.1"
+     ],
+     "shared_formal": [
+      "1.19.2"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    },
+    {
+     "dep_slug": "terralith",
+     "dep_version_number": "2.3.10",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.19.4",
+      "1.20.1",
+      "1.20.2",
+      "1.20.4",
+      "1.21.1"
+     ],
+     "shared_formal": [
+      "1.19.2",
+      "1.19.3"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "surveyor",
+   "rank": 1148,
+   "date": "2026-05-10T08:39:52.185927Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-api",
+     "dep_version_number": "0.144.3+26.1",
+     "class": "conflict_total",
+     "missing_formal": [
+      "26.1.2"
+     ],
+     "shared_formal": [],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "auudio",
+   "rank": 1227,
+   "date": "2023-06-12T09:01:21.316177Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-api",
+     "dep_version_number": "0.86.1+1.20.1",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.20",
+      "1.20.2",
+      "1.20.4"
+     ],
+     "shared_formal": [
+      "1.20.1"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "spelunker",
+   "rank": 1657,
+   "date": "2023-06-20T19:46:10.378571Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-api",
+     "dep_version_number": "0.83.1+1.20.1",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.20"
+     ],
+     "shared_formal": [
+      "1.20.1"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pickup-me",
+   "rank": 1718,
+   "date": "2023-06-15T07:39:53.325923Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-api",
+     "dep_version_number": "0.86.1+1.20.1",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.20"
+     ],
+     "shared_formal": [
+      "1.20.1"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "fabric-seasons-croptopia-compat",
+   "rank": 1776,
+   "date": "2023-04-18T19:24:23.572239Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-seasons",
+     "dep_version_number": "2.2.1+1.19",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.19.3",
+      "1.19.4",
+      "1.20",
+      "1.20.1",
+      "1.20.2",
+      "1.20.4",
+      "1.21.1"
+     ],
+     "shared_formal": [
+      "1.19.2"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "quality-sounds",
+   "rank": 1799,
+   "date": "2023-10-21T03:47:06.990512Z",
+   "edges": [
+    {
+     "dep_slug": "cloth-config",
+     "dep_version_number": "12.0.109+forge",
+     "class": "conflict_total",
+     "missing_formal": [
+      "1.20.2"
+     ],
+     "shared_formal": [],
+     "common_loaders": [
+      "forge"
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pockets",
+   "rank": 1842,
+   "date": "2023-07-16T01:56:25.086182Z",
+   "edges": [
+    {
+     "dep_slug": "fabric-api",
+     "dep_version_number": "0.86.1+1.20.1",
+     "class": "conflict_partial",
+     "missing_formal": [
+      "1.20"
+     ],
+     "shared_formal": [
+      "1.20.1"
+     ],
+     "common_loaders": [
+      "fabric"
+     ]
+    }
+   ]
+  }
+ ],
+ "recent_total_only": {
+  "eligible": 430,
+  "total": 28,
+  "pct": 6.51
+ },
+ "audit_sample_slugs": [
+  "highlightitem",
+  "wathe-blood",
+  "seymouranalyzer",
+  "simpletms-tms-and-trs-for-cobblemon",
+  "acedium-sodiumized",
+  "dynamictreestfc",
+  "create-encased",
+  "hadean-breathe",
+  "waypointer",
+  "ae2cc",
+  "smuc",
+  "sable-true-impact",
+  "vs-wakes-compat",
+  "easyplaceshulkersupply",
+  "pack-it-up",
+  "createkart",
+  "ship-trails-for-sable",
+  "goodall",
+  "dmz-outfits-plus",
+  "smart-villagers-follow-emeralds",
+  "marbleds-arsenal",
+  "more-beautiful-slabs",
+  "mekanism-additions",
+  "colorfulanvils",
+  "particulate",
+  "create-biotech",
+  "dreamtinker",
+  "fartherlands",
+  "aero-reformation",
+  "signpost",
+  "twixxels-stalker-port",
+  "culinaire",
+  "betterbookshelves",
+  "enderdrives",
+  "ochetgenyo",
+  "perfect-parity-pale-garden-awakens",
+  "hoofprint",
+  "buildcraft-transport",
+  "aeronautics-calibrated",
+  "create-aeronautics-rechiseled-compatibility",
+  "modmenuc",
+  "fabric-seasons-delight-compat",
+  "cobblemon-myths-and-legends-sidemod",
+  "vesture",
+  "stratospherical-expansion",
+  "deeper-and-darker-spellbooks",
+  "fabric-tree-chopper",
+  "advancements-search",
+  "ctov-immersive-engineering-compat",
+  "archipelago-additions",
+  "touhou-origins",
+  "god-damn-repackager",
+  "cosmetic-armor",
+  "cheds-realism-mod",
+  "cobblemon-riders-call",
+  "drive-by-wiretypewriter",
+  "wingsoffreedom",
+  "overlord",
+  "clangor",
+  "knifes-pack-from-cs2"
+ ],
+ "audit": {
+  "n": 60,
+  "agree": 60,
+  "seed": 9303,
+  "single_annotator": true,
+  "classes": {
+   "eligible_no_conflict": 45,
+   "conflict_partial": 10,
+   "conflict_total": 5
+  }
+ },
+ "by_any_common_loader": {
+  "fabric": {
+   "eligible": 337,
+   "conflict": 120,
+   "pct": 35.61
+  },
+  "forge": {
+   "eligible": 158,
+   "conflict": 17,
+   "pct": 10.76
+  },
+  "neoforge": {
+   "eligible": 166,
+   "conflict": 18,
+   "pct": 10.84
+  },
+  "ornithe": {
+   "eligible": 1,
+   "conflict": 0,
+   "pct": 0.0
+  },
+  "quilt": {
+   "eligible": 36,
+   "conflict": 15,
+   "pct": 41.67
+  }
+ },
+ "by_any_common_loader_note": "non-exclusive project subgroups; eligible counts sum above 638",
+ "by_single_common_loader_only": {
+  "fabric": {
+   "eligible": 304,
+   "conflict": 106,
+   "pct": 34.87
+  },
+  "forge": {
+   "eligible": 139,
+   "conflict": 13,
+   "pct": 9.35
+  },
+  "neoforge": {
+   "eligible": 148,
+   "conflict": 12,
+   "pct": 8.11
+  },
+  "ornithe": {
+   "eligible": 1,
+   "conflict": 0,
+   "pct": 0.0
+  },
+  "quilt": {
+   "eligible": 6,
+   "conflict": 1,
+   "pct": 16.67
+  }
+ },
+ "multi_loader_projects": 40
+}

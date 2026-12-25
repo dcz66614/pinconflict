@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "highlightitem",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "26.4/26.4.1 both covered by pinned fabric-api; agree no conflict"
+ },
+ {
+  "slug": "wathe-blood",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "single 1.21.1 covered by wathe pin; agree"
+ },
+ {
+  "slug": "seymouranalyzer",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "26.2 covered by cloth-config pin; agree"
+ },
+ {
+  "slug": "simpletms-tms-and-trs-for-cobblemon",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "cobblemon pin covers 1.21.1 neoforge; agree"
+ },
+ {
+  "slug": "acedium-sodiumized",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "sodium neoforge pin covers 1.21.1; agree"
+ },
+ {
+  "slug": "dynamictreestfc",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "terrafirmacraft pin covers 1.21.1; agree"
+ },
+ {
+  "slug": "create-encased",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "create pin covers 1.21.1; agree"
+ },
+ {
+  "slug": "hadean-breathe",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "vzlinglib forge pin covers 1.20.1; agree"
+ },
+ {
+  "slug": "waypointer",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "both pins declare 26.3 despite hypixel version name saying mc26.1; declarations agree, no conflict"
+ },
+ {
+  "slug": "ae2cc",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "all three pins stop at 1.20.1 while source also claims 1.20.2; partial correct x3"
+ },
+ {
+  "slug": "smuc",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "source claims 26.3, fabric-api pin only 26.2; partial correct, recent"
+ },
+ {
+  "slug": "sable-true-impact",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "sable pin covers 1.21.1; agree"
+ },
+ {
+  "slug": "vs-wakes-compat",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "wakes pin covers 1.20.1; agree"
+ },
+ {
+  "slug": "easyplaceshulkersupply",
+  "project_class": "conflict_total",
+  "agree": true,
+  "note": "malilib pin does not declare 26.2 (total); litematica pin unlisted excluded correctly"
+ },
+ {
+  "slug": "pack-it-up",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "fabric-api pin 1.20.1 only, source also 1.20; stale-tag partial correct"
+ },
+ {
+  "slug": "createkart",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "create pin covers; agree"
+ },
+ {
+  "slug": "ship-trails-for-sable",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "wakes-reforged covers; sable pin has no common loader with source, excluded per definition"
+ },
+ {
+  "slug": "goodall",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "geckolib forge pin covers 1.19.2; agree"
+ },
+ {
+  "slug": "dmz-outfits-plus",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "dragonminez pin covers 1.20.1; agree"
+ },
+ {
+  "slug": "smart-villagers-follow-emeralds",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "source claims six formal versions, fabric-api pin only 1.20.1; broad-tag partial correct"
+ },
+ {
+  "slug": "marbleds-arsenal",
+  "project_class": "conflict_total",
+  "agree": true,
+  "note": "dep is a 1.19.2 build, source claims 1.20/1.20.1, no overlap; total correct"
+ },
+ {
+  "slug": "more-beautiful-slabs",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "blackwolf pin covers 26.4.1; agree"
+ },
+ {
+  "slug": "mekanism-additions",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "same-version mekanism pin covers 26.4.1; agree"
+ },
+ {
+  "slug": "colorfulanvils",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "kotlin pin covers both 1.20 and 1.20.1; agree"
+ },
+ {
+  "slug": "particulate",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "both pins cover 1.21.11; agree"
+ },
+ {
+  "slug": "create-biotech",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "ponderer pin covers 1.21.1; agree"
+ },
+ {
+  "slug": "dreamtinker",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "both forge pins cover 1.20.1; agree"
+ },
+ {
+  "slug": "fartherlands",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "dacl pin covers 26.3; agree"
+ },
+ {
+  "slug": "aero-reformation",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "create/cannons cover; sable pin no common loader excluded"
+ },
+ {
+  "slug": "signpost",
+  "project_class": "conflict_total",
+  "agree": true,
+  "note": "source 26.3 but fabric-api pin is a 1.21.1 build; total correct, striking recent case"
+ },
+ {
+  "slug": "twixxels-stalker-port",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "cloth-config forge pin covers 1.20.1; agree"
+ },
+ {
+  "slug": "culinaire",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "fabric-api pin misses 1.20; stale-tag partial correct"
+ },
+ {
+  "slug": "betterbookshelves",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "fabric-api pin exactly 1.20; agree no conflict"
+ },
+ {
+  "slug": "enderdrives",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "ae2 beta pin declares 26.1.2; agree"
+ },
+ {
+  "slug": "ochetgenyo",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "fabric-api pin misses 1.20; partial correct"
+ },
+ {
+  "slug": "perfect-parity-pale-garden-awakens",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "terrablender pin covers 1.21.1; agree"
+ },
+ {
+  "slug": "hoofprint",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "surveyor and fabric-api pins cover different subsets of 26.1.x, neither all; partial correct x2"
+ },
+ {
+  "slug": "buildcraft-transport",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "buildcraft-core pin covers 1.12.2; agree"
+ },
+ {
+  "slug": "aeronautics-calibrated",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "sable pin excluded no common loader; other two pins cover 1.21.1; project no-conflict correct"
+ },
+ {
+  "slug": "create-aeronautics-rechiseled-compatibility",
+  "project_class": "conflict_total",
+  "agree": true,
+  "note": "rechiseled pin is mc1.21.11 build vs source 1.21.1; total correct despite sable pin fine"
+ },
+ {
+  "slug": "modmenuc",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "all three pins cover 26.4; agree"
+ },
+ {
+  "slug": "fabric-seasons-delight-compat",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "source claims seven versions to 1.21.1, fabric-seasons pin only 1.19.2; broad-tag partial correct"
+ },
+ {
+  "slug": "cobblemon-myths-and-legends-sidemod",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "cobblemon forge pin covers 1.20.1; agree"
+ },
+ {
+  "slug": "vesture",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "data_api pin covers 1.21.2, four common loaders (joint-tagging ambiguity noted); agree"
+ },
+ {
+  "slug": "stratospherical-expansion",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "terrablender pin misses 1.20; partial correct"
+ },
+ {
+  "slug": "deeper-and-darker-spellbooks",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "both pins cover 1.20.1; agree"
+ },
+ {
+  "slug": "fabric-tree-chopper",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "fabric-api pin covers 1.19.2; agree"
+ },
+ {
+  "slug": "advancements-search",
+  "project_class": "conflict_total",
+  "agree": true,
+  "note": "kotlin pin declares neither 26.4 nor 26.4.1; total correct, recent"
+ },
+ {
+  "slug": "ctov-immersive-engineering-compat",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "ct-overhaul pin covers both versions; agree"
+ },
+ {
+  "slug": "archipelago-additions",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "three isle-of-berk pins all cover 1.18.2; agree"
+ },
+ {
+  "slug": "touhou-origins",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "origins pin covers 1.20.2; agree"
+ },
+ {
+  "slug": "god-damn-repackager",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "create pin covers; agree"
+ },
+ {
+  "slug": "cosmetic-armor",
+  "project_class": "conflict_partial",
+  "agree": true,
+  "note": "trinkets fine, fabric-api pin misses 1.20; partial correct"
+ },
+ {
+  "slug": "cheds-realism-mod",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "midnightlib/puzzle cover 26.1.2; cheds-ctm dep not a mod excluded correctly"
+ },
+ {
+  "slug": "cobblemon-riders-call",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "cobblemon pin covers; agree"
+ },
+ {
+  "slug": "drive-by-wiretypewriter",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "both sable/aeronautics pins cover 1.21.1; agree"
+ },
+ {
+  "slug": "wingsoffreedom",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "lyonheart pin covers 1.16.5; agree"
+ },
+ {
+  "slug": "overlord",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "both pins cover 1.19.2; agree"
+ },
+ {
+  "slug": "clangor",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "yacl and fabric-api pins cover 26.4/26.4.1; agree"
+ },
+ {
+  "slug": "knifes-pack-from-cs2",
+  "project_class": "eligible_no_conflict",
+  "agree": true,
+  "note": "lr-tactical pin covers 1.20.1; agree"
+ }
+]

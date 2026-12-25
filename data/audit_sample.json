@@ -1,0 +1,3915 @@
+[
+ {
+  "rank": 8697,
+  "project_id": "d5BXxnVG",
+  "slug": "highlightitem",
+  "downloads": 52294,
+  "team": "vgNIRSOl",
+  "latest_version": "RPgxsYaY",
+  "source_date": "2026-12-21T15:05:06.637747Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.4",
+   "26.4.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 8697,
+    "source_project": "d5BXxnVG",
+    "source_slug": "highlightitem",
+    "source_team": "vgNIRSOl",
+    "source_version": "RPgxsYaY",
+    "source_version_number": "fabric-3.1.0",
+    "source_date": "2026-12-21T15:05:06.637747Z",
+    "source_downloads": 52294,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "ePTbzLyF",
+    "dep_version_number": "0.170.0+26.4.1",
+    "dep_date": "2026-12-18T10:57:32.702029Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.4",
+     "26.4.1"
+    ],
+    "dep_formal": [
+     "26.4",
+     "26.4.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.4",
+     "26.4.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 6200,
+  "project_id": "FZmuqTmg",
+  "slug": "wathe-blood",
+  "downloads": 111266,
+  "team": "pnkeE7Ng",
+  "latest_version": "Y5dF5dze",
+  "source_date": "2026-10-09T05:11:06.577304Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 6200,
+    "source_project": "FZmuqTmg",
+    "source_slug": "wathe-blood",
+    "source_team": "pnkeE7Ng",
+    "source_version": "Y5dF5dze",
+    "source_version_number": "1.41",
+    "source_date": "2026-10-09T05:11:06.577304Z",
+    "source_downloads": 111266,
+    "dep_project": "XoU7Lf7D",
+    "dep_slug": "wathe",
+    "dep_team": "9Na5jrmX",
+    "dep_version": "3Kw6IUoN",
+    "dep_version_number": "1.3.2-1.21.1",
+    "dep_date": "2025-12-20T18:31:10.576288Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 11669,
+  "project_id": "nLdyqxgd",
+  "slug": "seymouranalyzer",
+  "downloads": 25964,
+  "team": "8NpncAot",
+  "latest_version": "2dZmv0VG",
+  "source_date": "2026-11-10T13:40:53.776394Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.2"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 11669,
+    "source_project": "nLdyqxgd",
+    "source_slug": "seymouranalyzer",
+    "source_team": "8NpncAot",
+    "source_version": "2dZmv0VG",
+    "source_version_number": "1.4.5",
+    "source_date": "2026-11-10T13:40:53.776394Z",
+    "source_downloads": 25964,
+    "dep_project": "9s6osm5g",
+    "dep_slug": "cloth-config",
+    "dep_team": "z9omIQMN",
+    "dep_version": "Nv3xnWXd",
+    "dep_version_number": "26.2.155+fabric",
+    "dep_date": "2026-06-18T00:27:27.147096Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.2"
+    ],
+    "dep_formal": [
+     "26.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 667,
+  "project_id": "yFqR0DNc",
+  "slug": "simpletms-tms-and-trs-for-cobblemon",
+  "downloads": 5628613,
+  "team": "TxfZw8Kc",
+  "latest_version": "uaKfPMYS",
+  "source_date": "2025-12-11T07:06:51.967528Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 667,
+    "source_project": "yFqR0DNc",
+    "source_slug": "simpletms-tms-and-trs-for-cobblemon",
+    "source_team": "TxfZw8Kc",
+    "source_version": "uaKfPMYS",
+    "source_version_number": "2.3.3",
+    "source_date": "2025-12-11T07:06:51.967528Z",
+    "source_downloads": 5628613,
+    "dep_project": "MdwFAVRL",
+    "dep_slug": "cobblemon",
+    "dep_team": "tbD5PVl4",
+    "dep_version": "Uz1QF4Md",
+    "dep_version_number": "1.7.1",
+    "dep_date": "2025-11-29T02:16:57.041032Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 8466,
+  "project_id": "sBwZemk4",
+  "slug": "acedium-sodiumized",
+  "downloads": 55788,
+  "team": "R7C5X2JY",
+  "latest_version": "S4wpnnLH",
+  "source_date": "2026-09-07T18:27:12.600820Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 8466,
+    "source_project": "sBwZemk4",
+    "source_slug": "acedium-sodiumized",
+    "source_team": "R7C5X2JY",
+    "source_version": "S4wpnnLH",
+    "source_version_number": "0.4.2+mc1.21.1",
+    "source_date": "2026-09-07T18:27:12.600820Z",
+    "source_downloads": 55788,
+    "dep_project": "AANobbMI",
+    "dep_slug": "sodium",
+    "dep_team": "4reLOAKe",
+    "dep_version": "uMOpc5uV",
+    "dep_version_number": "mc1.21.1-0.8.13-neoforge",
+    "dep_date": "2026-08-28T20:55:02.593669Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 12226,
+  "project_id": "8u5EZQJb",
+  "slug": "dynamictreestfc",
+  "downloads": 22934,
+  "team": "vKhOljTe",
+  "latest_version": "HArABhLK",
+  "source_date": "2026-09-07T04:34:49.733524Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 12226,
+    "source_project": "8u5EZQJb",
+    "source_slug": "dynamictreestfc",
+    "source_team": "vKhOljTe",
+    "source_version": "HArABhLK",
+    "source_version_number": "3.0.1",
+    "source_date": "2026-09-07T04:34:49.733524Z",
+    "source_downloads": 22934,
+    "dep_project": "JaCEZUhg",
+    "dep_slug": "terrafirmacraft",
+    "dep_team": "O5bPkI8q",
+    "dep_version": "RJ6r1FC1",
+    "dep_version_number": "4.2.8",
+    "dep_date": "2026-08-17T01:17:10.238094Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 1129,
+  "project_id": "hSSqdyU1",
+  "slug": "create-encased",
+  "downloads": 2733122,
+  "team": "2kLgzoqi",
+  "latest_version": "tFR79nyG",
+  "source_date": "2026-11-17T21:14:11.016518Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 1129,
+    "source_project": "hSSqdyU1",
+    "source_slug": "create-encased",
+    "source_team": "2kLgzoqi",
+    "source_version": "tFR79nyG",
+    "source_version_number": "1.21.1-1.10.1-fix1",
+    "source_date": "2026-11-17T21:14:11.016518Z",
+    "source_downloads": 2733122,
+    "dep_project": "LNytGWDc",
+    "dep_slug": "create",
+    "dep_team": "yyROG8qL",
+    "dep_version": "UjX6dr61",
+    "dep_version_number": "6.0.10+mc1.21.1",
+    "dep_date": "2026-04-21T22:20:03.579201Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 3556,
+  "project_id": "oQCVgXIL",
+  "slug": "hadean-breathe",
+  "downloads": 373734,
+  "team": "moNdiFhe",
+  "latest_version": "NQGQIU9O",
+  "source_date": "2026-10-13T05:43:13.888366Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 3556,
+    "source_project": "oQCVgXIL",
+    "source_slug": "hadean-breathe",
+    "source_team": "moNdiFhe",
+    "source_version": "NQGQIU9O",
+    "source_version_number": "0.25.7",
+    "source_date": "2026-10-13T05:43:13.888366Z",
+    "source_downloads": 373734,
+    "dep_project": "4paZYryj",
+    "dep_slug": "vzlinglib",
+    "dep_team": "tiN9bcKe",
+    "dep_version": "mIKxdWeC",
+    "dep_version_number": "0.98.8",
+    "dep_date": "2026-10-08T18:30:44.052658Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 11955,
+  "project_id": "VsST7Yka",
+  "slug": "waypointer",
+  "downloads": 24438,
+  "team": "CqBcBFF7",
+  "latest_version": "7OQ0V0jC",
+  "source_date": "2026-12-07T02:25:39.210365Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.3"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 11955,
+    "source_project": "VsST7Yka",
+    "source_slug": "waypointer",
+    "source_team": "CqBcBFF7",
+    "source_version": "7OQ0V0jC",
+    "source_version_number": "1.16.0",
+    "source_date": "2026-12-07T02:25:39.210365Z",
+    "source_downloads": 24438,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "nhe4QKNC",
+    "dep_version_number": "0.169.0+26.3",
+    "dep_date": "2026-12-04T15:50:20.188478Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.3"
+    ],
+    "dep_formal": [
+     "26.3"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.3"
+    ]
+   },
+   {
+    "rank": 11955,
+    "source_project": "VsST7Yka",
+    "source_slug": "waypointer",
+    "source_team": "CqBcBFF7",
+    "source_version": "7OQ0V0jC",
+    "source_version_number": "1.16.0",
+    "source_date": "2026-12-07T02:25:39.210365Z",
+    "source_downloads": 24438,
+    "dep_project": "1A2mKfBx",
+    "dep_slug": "hypixel-mod-api",
+    "dep_team": "GjCLlnQC",
+    "dep_version": "9AogwMDM",
+    "dep_version_number": "1.0.3+build.1+mc26.1",
+    "dep_date": "2026-11-21T00:34:52.250961Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.3"
+    ],
+    "dep_formal": [
+     "26.1",
+     "26.1.1",
+     "26.1.2",
+     "26.2",
+     "26.3",
+     "26.4"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.3"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 12381,
+  "project_id": "ZRtuvEQK",
+  "slug": "ae2cc",
+  "downloads": 22182,
+  "team": "yR0Qc0kv",
+  "latest_version": "9qt4DMlG",
+  "source_date": "2023-11-16T19:43:07.972280Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "1.20.1",
+   "1.20.2"
+  ],
+  "n_exact_required_pins": 3,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 12381,
+    "source_project": "ZRtuvEQK",
+    "source_slug": "ae2cc",
+    "source_team": "yR0Qc0kv",
+    "source_version": "9qt4DMlG",
+    "source_version_number": "1.0.0-1.20.1-FABRIC-0.0",
+    "source_date": "2023-11-16T19:43:07.972280Z",
+    "source_downloads": 22182,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "hFdJG9fY",
+    "dep_version_number": "0.85.0+1.20.1",
+    "dep_date": "2023-07-03T13:58:47.251398Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20.1",
+     "1.20.2"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [
+     "1.20.2"
+    ],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   },
+   {
+    "rank": 12381,
+    "source_project": "ZRtuvEQK",
+    "source_slug": "ae2cc",
+    "source_team": "yR0Qc0kv",
+    "source_version": "9qt4DMlG",
+    "source_version_number": "1.0.0-1.20.1-FABRIC-0.0",
+    "source_date": "2023-11-16T19:43:07.972280Z",
+    "source_downloads": 22182,
+    "dep_project": "XxWD5pD3",
+    "dep_slug": "ae2",
+    "dep_team": "CqWdb4w5",
+    "dep_version": "IWm9cQdw",
+    "dep_version_number": "15.0.10",
+    "dep_date": "2023-09-02T12:02:35.228260Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20.1",
+     "1.20.2"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [
+     "1.20.2"
+    ],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   },
+   {
+    "rank": 12381,
+    "source_project": "ZRtuvEQK",
+    "source_slug": "ae2cc",
+    "source_team": "yR0Qc0kv",
+    "source_version": "9qt4DMlG",
+    "source_version_number": "1.0.0-1.20.1-FABRIC-0.0",
+    "source_date": "2023-11-16T19:43:07.972280Z",
+    "source_downloads": 22182,
+    "dep_project": "gu7yAYhd",
+    "dep_slug": "cc-tweaked",
+    "dep_team": "xob83kJz",
+    "dep_version": "SG3YXVWw",
+    "dep_version_number": "1.105.0",
+    "dep_date": "2023-06-13T17:08:47.797301Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20.1",
+     "1.20.2"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [
+     "1.20.2"
+    ],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 2673,
+  "project_id": "I70N6bTC",
+  "slug": "smuc",
+  "downloads": 666657,
+  "team": "LUSU9DS3",
+  "latest_version": "g9FhLyv9",
+  "source_date": "2026-09-03T15:00:16.247548Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.2",
+   "26.3"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 2673,
+    "source_project": "I70N6bTC",
+    "source_slug": "smuc",
+    "source_team": "LUSU9DS3",
+    "source_version": "g9FhLyv9",
+    "source_version_number": "2.2.1",
+    "source_date": "2026-09-03T15:00:16.247548Z",
+    "source_downloads": 666657,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "3kB7XVBv",
+    "dep_version_number": "0.152.1+26.2",
+    "dep_date": "2026-06-15T09:50:19.414093Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.2",
+     "26.3"
+    ],
+    "dep_formal": [
+     "26.2"
+    ],
+    "missing_formal": [
+     "26.3"
+    ],
+    "shared_formal": [
+     "26.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 10418,
+  "project_id": "PskD6LDU",
+  "slug": "sable-true-impact",
+  "downloads": 33652,
+  "team": "3AZS5XfZ",
+  "latest_version": "MuLiB7bA",
+  "source_date": "2026-07-14T06:59:09.794560Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 10418,
+    "source_project": "PskD6LDU",
+    "source_slug": "sable-true-impact",
+    "source_team": "3AZS5XfZ",
+    "source_version": "MuLiB7bA",
+    "source_version_number": "0.5.7-delta",
+    "source_date": "2026-07-14T06:59:09.794560Z",
+    "source_downloads": 33652,
+    "dep_project": "T9PomCSv",
+    "dep_slug": "sable",
+    "dep_team": "856jGBG5",
+    "dep_version": "NGuyFOeE",
+    "dep_version_number": "2.0.0+mc1.21.1",
+    "dep_date": "2026-06-13T02:57:44.806927Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 11204,
+  "project_id": "ujSzXmLo",
+  "slug": "vs-wakes-compat",
+  "downloads": 28623,
+  "team": "ggpsJsXt",
+  "latest_version": "jiw2BlSW",
+  "source_date": "2024-10-20T21:32:52.046571Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 11204,
+    "source_project": "ujSzXmLo",
+    "source_slug": "vs-wakes-compat",
+    "source_team": "ggpsJsXt",
+    "source_version": "jiw2BlSW",
+    "source_version_number": "1.1.0",
+    "source_date": "2024-10-20T21:32:52.046571Z",
+    "source_downloads": 28623,
+    "dep_project": "dlNu0RQY",
+    "dep_slug": "wakes",
+    "dep_team": "hrqRTB6A",
+    "dep_version": "VOHf7p4D",
+    "dep_version_number": "0.2.4+1.20.1",
+    "dep_date": "2024-04-14T09:25:16.118723Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20",
+     "1.20.1",
+     "1.20.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 13638,
+  "project_id": "Qca79McR",
+  "slug": "easyplaceshulkersupply",
+  "downloads": 17495,
+  "team": "gU3t27PP",
+  "latest_version": "vEweKgXz",
+  "source_date": "2026-06-27T19:51:31.108434Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.2"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "conflict_total",
+  "edges": [
+   {
+    "rank": 13638,
+    "source_project": "Qca79McR",
+    "source_slug": "easyplaceshulkersupply",
+    "source_team": "gU3t27PP",
+    "source_version": "vEweKgXz",
+    "source_version_number": "26.2",
+    "source_date": "2026-06-27T19:51:31.108434Z",
+    "source_downloads": 17495,
+    "dep_project": "GcWjdA9I",
+    "dep_slug": "malilib",
+    "dep_team": "QWsnM3le",
+    "dep_version": "alF0apkB",
+    "dep_version_number": "0.28.2",
+    "dep_date": "2026-04-03T03:58:53.336572Z",
+    "class": "conflict_total",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.2"
+    ],
+    "dep_formal": [
+     "26.1",
+     "26.1.1",
+     "26.1.2"
+    ],
+    "missing_formal": [
+     "26.2"
+    ],
+    "shared_formal": []
+   },
+   {
+    "rank": 13638,
+    "source_project": "Qca79McR",
+    "source_slug": "easyplaceshulkersupply",
+    "source_team": "gU3t27PP",
+    "source_version": "vEweKgXz",
+    "source_version_number": "26.2",
+    "source_date": "2026-06-27T19:51:31.108434Z",
+    "source_downloads": 17495,
+    "dep_project": "bEpr0Arc",
+    "dep_slug": "litematica",
+    "dep_team": "pVzDhQb7",
+    "dep_version": "bIi0RmrQ",
+    "dep_version_number": "0.27.1",
+    "dep_date": "2026-04-03T04:11:34.746992Z",
+    "class": "excluded_unlisted"
+   }
+  ]
+ },
+ {
+  "rank": 8348,
+  "project_id": "czWH0F4i",
+  "slug": "pack-it-up",
+  "downloads": 57529,
+  "team": "BXXmpQdz",
+  "latest_version": "ETlZbcSR",
+  "source_date": "2023-06-20T19:53:33.122989Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "source_formal": [
+   "1.20",
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 8348,
+    "source_project": "czWH0F4i",
+    "source_slug": "pack-it-up",
+    "source_team": "BXXmpQdz",
+    "source_version": "ETlZbcSR",
+    "source_version_number": "0.3.1+1.20.1",
+    "source_date": "2023-06-20T19:53:33.122989Z",
+    "source_downloads": 57529,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "XheZ9iGK",
+    "dep_version_number": "0.86.1+1.20.1",
+    "dep_date": "2023-07-25T14:47:52.646050Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [
+     "1.20"
+    ],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 13635,
+  "project_id": "uIWvOIUD",
+  "slug": "createkart",
+  "downloads": 17504,
+  "team": "tcknlAV3",
+  "latest_version": "CN4BTPIj",
+  "source_date": "2026-10-19T08:22:44.091605Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 13635,
+    "source_project": "uIWvOIUD",
+    "source_slug": "createkart",
+    "source_team": "tcknlAV3",
+    "source_version": "CN4BTPIj",
+    "source_version_number": "3.1.0",
+    "source_date": "2026-10-19T08:22:44.091605Z",
+    "source_downloads": 17504,
+    "dep_project": "LNytGWDc",
+    "dep_slug": "create",
+    "dep_team": "yyROG8qL",
+    "dep_version": "UjX6dr61",
+    "dep_version_number": "6.0.10+mc1.21.1",
+    "dep_date": "2026-04-21T22:20:03.579201Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 11260,
+  "project_id": "C1XV6pSV",
+  "slug": "ship-trails-for-sable",
+  "downloads": 28284,
+  "team": "stcuBuFJ",
+  "latest_version": "BhXVJLQ5",
+  "source_date": "2026-05-21T15:36:43.757288Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 11260,
+    "source_project": "C1XV6pSV",
+    "source_slug": "ship-trails-for-sable",
+    "source_team": "stcuBuFJ",
+    "source_version": "BhXVJLQ5",
+    "source_version_number": "1.0.0",
+    "source_date": "2026-05-21T15:36:43.757288Z",
+    "source_downloads": 28284,
+    "dep_project": "E0SdeAoH",
+    "dep_slug": "wakes-reforged",
+    "dep_team": "yJ2At5xp",
+    "dep_version": "L5jTlkf7",
+    "dep_version_number": "1.0.5",
+    "dep_date": "2026-02-12T14:05:02.456412Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   },
+   {
+    "rank": 11260,
+    "source_project": "C1XV6pSV",
+    "source_slug": "ship-trails-for-sable",
+    "source_team": "stcuBuFJ",
+    "source_version": "BhXVJLQ5",
+    "source_version_number": "1.0.0",
+    "source_date": "2026-05-21T15:36:43.757288Z",
+    "source_downloads": 28284,
+    "dep_project": "T9PomCSv",
+    "dep_slug": "sable",
+    "dep_team": "856jGBG5",
+    "dep_version": "EV0eDTeG",
+    "dep_version_number": "1.2.2+mc1.21.1",
+    "dep_date": "2026-04-28T20:39:14.311063Z",
+    "class": "excluded_no_common_loader"
+   }
+  ]
+ },
+ {
+  "rank": 4202,
+  "project_id": "koiNUJ8V",
+  "slug": "goodall",
+  "downloads": 263078,
+  "team": "FIhUKrtB",
+  "latest_version": "3TYjkxtV",
+  "source_date": "2023-01-16T22:57:40.636005Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.19.2"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 4202,
+    "source_project": "koiNUJ8V",
+    "source_slug": "goodall",
+    "source_team": "FIhUKrtB",
+    "source_version": "3TYjkxtV",
+    "source_version_number": "1.2.0",
+    "source_date": "2023-01-16T22:57:40.636005Z",
+    "source_downloads": 263078,
+    "dep_project": "8BmcQJ2H",
+    "dep_slug": "geckolib",
+    "dep_team": "XGT1SohE",
+    "dep_version": "lxzmD9V4",
+    "dep_version_number": "3.1.40",
+    "dep_date": "2023-02-22T13:36:51.107554Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.19.2"
+    ],
+    "dep_formal": [
+     "1.19.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.19.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 11537,
+  "project_id": "XMCbSWNf",
+  "slug": "dmz-outfits-plus",
+  "downloads": 26727,
+  "team": "vl9R68Rb",
+  "latest_version": "hY9B7126",
+  "source_date": "2026-10-23T18:13:23.798860Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 11537,
+    "source_project": "XMCbSWNf",
+    "source_slug": "dmz-outfits-plus",
+    "source_team": "vl9R68Rb",
+    "source_version": "hY9B7126",
+    "source_version_number": "1.1.0",
+    "source_date": "2026-10-23T18:13:23.798860Z",
+    "source_downloads": 26727,
+    "dep_project": "KzaFOUnM",
+    "dep_slug": "dragonminez",
+    "dep_team": "37xIe8Wa",
+    "dep_version": "3nadKnJi",
+    "dep_version_number": "2.2",
+    "dep_date": "2026-10-22T12:15:27.550686Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 8999,
+  "project_id": "KCvFkdNn",
+  "slug": "smart-villagers-follow-emeralds",
+  "downloads": 48103,
+  "team": "KRxsgqFM",
+  "latest_version": "SCHXG0KP",
+  "source_date": "2023-07-13T14:43:01.711372Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "1.19.4",
+   "1.20",
+   "1.20.1",
+   "1.20.2",
+   "1.20.3",
+   "1.20.4"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 8999,
+    "source_project": "KCvFkdNn",
+    "source_slug": "smart-villagers-follow-emeralds",
+    "source_team": "KRxsgqFM",
+    "source_version": "SCHXG0KP",
+    "source_version_number": "1.0.0+1.19.4-1.20",
+    "source_date": "2023-07-13T14:43:01.711372Z",
+    "source_downloads": 48103,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "XheZ9iGK",
+    "dep_version_number": "0.86.1+1.20.1",
+    "dep_date": "2023-07-25T14:47:52.646050Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.19.4",
+     "1.20",
+     "1.20.1",
+     "1.20.2",
+     "1.20.3",
+     "1.20.4"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [
+     "1.19.4",
+     "1.20",
+     "1.20.2",
+     "1.20.3",
+     "1.20.4"
+    ],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 2809,
+  "project_id": "GBB5TIXx",
+  "slug": "marbleds-arsenal",
+  "downloads": 610939,
+  "team": "bkrnaozN",
+  "latest_version": "H1zTw3ka",
+  "source_date": "2026-03-16T04:00:15.777610Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.20",
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_total",
+  "edges": [
+   {
+    "rank": 2809,
+    "source_project": "GBB5TIXx",
+    "source_slug": "marbleds-arsenal",
+    "source_team": "bkrnaozN",
+    "source_version": "H1zTw3ka",
+    "source_version_number": "2.4.0.0",
+    "source_date": "2026-03-16T04:00:15.777610Z",
+    "source_downloads": 610939,
+    "dep_project": "DH83K7CS",
+    "dep_slug": "miscellaneous-metals",
+    "dep_team": "4agmllGQ",
+    "dep_version": "zaADGus1",
+    "dep_version_number": "1.19.2-1.0.3.1",
+    "dep_date": "2025-01-17T05:46:47.303216Z",
+    "class": "conflict_total",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.19.2"
+    ],
+    "missing_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "shared_formal": []
+   }
+  ]
+ },
+ {
+  "rank": 13757,
+  "project_id": "wcpPgNHy",
+  "slug": "more-beautiful-slabs",
+  "downloads": 17138,
+  "team": "C6ww5jkY",
+  "latest_version": "zXy7wWyX",
+  "source_date": "2026-12-19T10:32:18.760781Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.4.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 13757,
+    "source_project": "wcpPgNHy",
+    "source_slug": "more-beautiful-slabs",
+    "source_team": "C6ww5jkY",
+    "source_version": "zXy7wWyX",
+    "source_version_number": "1.10.2",
+    "source_date": "2026-12-19T10:32:18.760781Z",
+    "source_downloads": 17138,
+    "dep_project": "mskYGmCA",
+    "dep_slug": "blackwolf-library",
+    "dep_team": "YXX6xBv3",
+    "dep_version": "ycPE9Vqy",
+    "dep_version_number": "1.4.6-Fabric",
+    "dep_date": "2026-12-18T11:48:14.942981Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.4.1"
+    ],
+    "dep_formal": [
+     "26.4.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.4.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 2067,
+  "project_id": "a6F3uASn",
+  "slug": "mekanism-additions",
+  "downloads": 1074293,
+  "team": "fAVJMFQk",
+  "latest_version": "wfkhrQTO",
+  "source_date": "2026-12-24T19:18:15.323462Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "26.4.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 2067,
+    "source_project": "a6F3uASn",
+    "source_slug": "mekanism-additions",
+    "source_team": "fAVJMFQk",
+    "source_version": "wfkhrQTO",
+    "source_version_number": "10.8.0.89",
+    "source_date": "2026-12-24T19:18:15.323462Z",
+    "source_downloads": 1074293,
+    "dep_project": "Ce6I4WUE",
+    "dep_slug": "mekanism",
+    "dep_team": "td7tkc0C",
+    "dep_version": "AAe7Bgtb",
+    "dep_version_number": "10.8.0.89",
+    "dep_date": "2026-12-24T19:17:58.200460Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "26.4.1"
+    ],
+    "dep_formal": [
+     "26.4.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.4.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 14737,
+  "project_id": "Di6KteGa",
+  "slug": "colorfulanvils",
+  "downloads": 14568,
+  "team": "LriouZVT",
+  "latest_version": "2RmWRyLP",
+  "source_date": "2023-06-15T18:27:50.898909Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "source_formal": [
+   "1.20",
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 14737,
+    "source_project": "Di6KteGa",
+    "source_slug": "colorfulanvils",
+    "source_team": "LriouZVT",
+    "source_version": "2RmWRyLP",
+    "source_version_number": "1.2.0+1.20.x",
+    "source_date": "2023-06-15T18:27:50.898909Z",
+    "source_downloads": 14568,
+    "dep_project": "Ha28R6CL",
+    "dep_slug": "fabric-language-kotlin",
+    "dep_team": "tn8Zu9Q7",
+    "dep_version": "s10JMAtS",
+    "dep_version_number": "1.10.8+kotlin.1.9.0",
+    "dep_date": "2023-07-20T10:57:40.507916Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.14",
+     "1.14.1",
+     "1.14.2",
+     "1.14.3",
+     "1.14.4",
+     "1.15",
+     "1.15.1",
+     "1.15.2",
+     "1.16",
+     "1.16.1",
+     "1.16.2",
+     "1.16.3",
+     "1.16.4",
+     "1.16.5",
+     "1.17",
+     "1.17.1",
+     "1.18",
+     "1.18.1",
+     "1.18.2",
+     "1.19",
+     "1.19.1",
+     "1.19.2",
+     "1.19.3",
+     "1.19.4",
+     "1.20",
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20",
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 3903,
+  "project_id": "nIGZuP7R",
+  "slug": "particulate",
+  "downloads": 305849,
+  "team": "170ytFwt",
+  "latest_version": "J3NRIGlb",
+  "source_date": "2026-02-17T14:02:06.230831Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "1.21.11"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 3903,
+    "source_project": "nIGZuP7R",
+    "source_slug": "particulate",
+    "source_team": "170ytFwt",
+    "source_version": "J3NRIGlb",
+    "source_version_number": "1.0.7+1.21.11",
+    "source_date": "2026-02-17T14:02:06.230831Z",
+    "source_downloads": 305849,
+    "dep_project": "ccKDOlHs",
+    "dep_slug": "owo-lib",
+    "dep_team": "SH3qQlP1",
+    "dep_version": "33Ei8Thm",
+    "dep_version_number": "0.13.0+1.21.11",
+    "dep_date": "2026-01-31T22:46:24.444719Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.21.11"
+    ],
+    "dep_formal": [
+     "1.21.11"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.11"
+    ]
+   },
+   {
+    "rank": 3903,
+    "source_project": "nIGZuP7R",
+    "source_slug": "particulate",
+    "source_team": "170ytFwt",
+    "source_version": "J3NRIGlb",
+    "source_version_number": "1.0.7+1.21.11",
+    "source_date": "2026-02-17T14:02:06.230831Z",
+    "source_downloads": 305849,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "i5tSkVBH",
+    "dep_version_number": "0.141.3+1.21.11",
+    "dep_date": "2026-02-03T09:28:26.495569Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.21.11"
+    ],
+    "dep_formal": [
+     "1.21.11"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.11"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 4857,
+  "project_id": "UW0IjVT0",
+  "slug": "create-biotech",
+  "downloads": 193142,
+  "team": "dn7EQIFL",
+  "latest_version": "pH16U3hv",
+  "source_date": "2026-12-18T15:09:08.628265Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 4857,
+    "source_project": "UW0IjVT0",
+    "source_slug": "create-biotech",
+    "source_team": "dn7EQIFL",
+    "source_version": "pH16U3hv",
+    "source_version_number": "2.2.1.1",
+    "source_date": "2026-12-18T15:09:08.628265Z",
+    "source_downloads": 193142,
+    "dep_project": "eAIbOexg",
+    "dep_slug": "ponderer-lib",
+    "dep_team": "ZcWCuqyZ",
+    "dep_version": "Pkv8xtpc",
+    "dep_version_number": "0.1.3",
+    "dep_date": "2026-12-11T04:52:05.391600Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 6559,
+  "project_id": "OL4M5bdp",
+  "slug": "dreamtinker",
+  "downloads": 97322,
+  "team": "w1gsKUYj",
+  "latest_version": "P35qeiIV",
+  "source_date": "2026-09-28T00:54:40.147070Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 6559,
+    "source_project": "OL4M5bdp",
+    "source_slug": "dreamtinker",
+    "source_team": "w1gsKUYj",
+    "source_version": "P35qeiIV",
+    "source_version_number": "2.2.9.1-1.20.1-SNAPSHOT",
+    "source_date": "2026-09-28T00:54:40.147070Z",
+    "source_downloads": 97322,
+    "dep_project": "dJ1U2Z0E",
+    "dep_slug": "esotericismtinker",
+    "dep_team": "qQHXJ8TG",
+    "dep_version": "megigwsj",
+    "dep_version_number": "1.1-SNAPSHOT",
+    "dep_date": "2026-07-04T13:28:24.149855Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   },
+   {
+    "rank": 6559,
+    "source_project": "OL4M5bdp",
+    "source_slug": "dreamtinker",
+    "source_team": "w1gsKUYj",
+    "source_version": "P35qeiIV",
+    "source_version_number": "2.2.9.1-1.20.1-SNAPSHOT",
+    "source_date": "2026-09-28T00:54:40.147070Z",
+    "source_downloads": 97322,
+    "dep_project": "rxIIYO6c",
+    "dep_slug": "tinkers-construct",
+    "dep_team": "cwCajnNu",
+    "dep_version": "kfptyb1D",
+    "dep_version_number": "3.12.0.220",
+    "dep_date": "2026-09-04T22:26:13.237786Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 13112,
+  "project_id": "XhEcOKbz",
+  "slug": "fartherlands",
+  "downloads": 19257,
+  "team": "bQV9xlHZ",
+  "latest_version": "mb8ThNs3",
+  "source_date": "2026-09-17T12:53:16.914117Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.3"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 13112,
+    "source_project": "XhEcOKbz",
+    "source_slug": "fartherlands",
+    "source_team": "bQV9xlHZ",
+    "source_version": "mb8ThNs3",
+    "source_version_number": "1.7",
+    "source_date": "2026-09-17T12:53:16.914117Z",
+    "source_downloads": 19257,
+    "dep_project": "Y6oD1lqQ",
+    "dep_slug": "dacl",
+    "dep_team": "id3BE73i",
+    "dep_version": "Xwu7jEJb",
+    "dep_version_number": "1.5",
+    "dep_date": "2026-07-15T16:16:56.574624Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.3"
+    ],
+    "dep_formal": [
+     "26.2",
+     "26.3"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.3"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 8317,
+  "project_id": "EYJ4oFpq",
+  "slug": "aero-reformation",
+  "downloads": 58040,
+  "team": "q4ZwtuD7",
+  "latest_version": "cUMsnTnr",
+  "source_date": "2026-12-19T04:48:23.845075Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 3,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 8317,
+    "source_project": "EYJ4oFpq",
+    "source_slug": "aero-reformation",
+    "source_team": "q4ZwtuD7",
+    "source_version": "cUMsnTnr",
+    "source_version_number": "1.3.3.7",
+    "source_date": "2026-12-19T04:48:23.845075Z",
+    "source_downloads": 58040,
+    "dep_project": "LNytGWDc",
+    "dep_slug": "create",
+    "dep_team": "yyROG8qL",
+    "dep_version": "UjX6dr61",
+    "dep_version_number": "6.0.10+mc1.21.1",
+    "dep_date": "2026-04-21T22:20:03.579201Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   },
+   {
+    "rank": 8317,
+    "source_project": "EYJ4oFpq",
+    "source_slug": "aero-reformation",
+    "source_team": "q4ZwtuD7",
+    "source_version": "cUMsnTnr",
+    "source_version_number": "1.3.3.7",
+    "source_date": "2026-12-19T04:48:23.845075Z",
+    "source_downloads": 58040,
+    "dep_project": "GWp4jCJj",
+    "dep_slug": "create-big-cannons",
+    "dep_team": "wSZxKcuJ",
+    "dep_version": "bsGaXKEd",
+    "dep_version_number": "5.11.3",
+    "dep_date": "2026-04-28T00:13:21.361458Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   },
+   {
+    "rank": 8317,
+    "source_project": "EYJ4oFpq",
+    "source_slug": "aero-reformation",
+    "source_team": "q4ZwtuD7",
+    "source_version": "cUMsnTnr",
+    "source_version_number": "1.3.3.7",
+    "source_date": "2026-12-19T04:48:23.845075Z",
+    "source_downloads": 58040,
+    "dep_project": "T9PomCSv",
+    "dep_slug": "sable",
+    "dep_team": "856jGBG5",
+    "dep_version": "hyQUls27",
+    "dep_version_number": "2.0.3+mc1.21.1",
+    "dep_date": "2026-06-17T04:32:50.469591Z",
+    "class": "excluded_no_common_loader"
+   }
+  ]
+ },
+ {
+  "rank": 12214,
+  "project_id": "twy9eWkt",
+  "slug": "signpost",
+  "downloads": 22992,
+  "team": "dGeFaVmn",
+  "latest_version": "SyxI5JYt",
+  "source_date": "2026-10-04T14:18:47.866107Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.3"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_total",
+  "edges": [
+   {
+    "rank": 12214,
+    "source_project": "twy9eWkt",
+    "source_slug": "signpost",
+    "source_team": "dGeFaVmn",
+    "source_version": "SyxI5JYt",
+    "source_version_number": "2.04.1",
+    "source_date": "2026-10-04T14:18:47.866107Z",
+    "source_downloads": 22992,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "Mys3P7lK",
+    "dep_version_number": "0.116.17+1.21.1",
+    "dep_date": "2026-09-01T16:40:04.373428Z",
+    "class": "conflict_total",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.3"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [
+     "26.3"
+    ],
+    "shared_formal": []
+   }
+  ]
+ },
+ {
+  "rank": 4881,
+  "project_id": "22DjjzSP",
+  "slug": "twixxels-stalker-port",
+  "downloads": 191008,
+  "team": "anDobNgY",
+  "latest_version": "YJ4GxGY5",
+  "source_date": "2026-06-12T04:05:48.639748Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 4881,
+    "source_project": "22DjjzSP",
+    "source_slug": "twixxels-stalker-port",
+    "source_team": "anDobNgY",
+    "source_version": "YJ4GxGY5",
+    "source_version_number": "1.0.0",
+    "source_date": "2026-06-12T04:05:48.639748Z",
+    "source_downloads": 191008,
+    "dep_project": "9s6osm5g",
+    "dep_slug": "cloth-config",
+    "dep_team": "z9omIQMN",
+    "dep_version": "aAaLEVNM",
+    "dep_version_number": "11.0.99+forge",
+    "dep_date": "2023-06-08T05:33:36.568281Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 6557,
+  "project_id": "MO1ODvmm",
+  "slug": "culinaire",
+  "downloads": 97440,
+  "team": "QRpctIgK",
+  "latest_version": "EHWeIIJg",
+  "source_date": "2023-06-28T14:51:18.018467Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "source_formal": [
+   "1.20",
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 6557,
+    "source_project": "MO1ODvmm",
+    "source_slug": "culinaire",
+    "source_team": "QRpctIgK",
+    "source_version": "EHWeIIJg",
+    "source_version_number": "v3.0.0",
+    "source_date": "2023-06-28T14:51:18.018467Z",
+    "source_downloads": 97440,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "XheZ9iGK",
+    "dep_version_number": "0.86.1+1.20.1",
+    "dep_date": "2023-07-25T14:47:52.646050Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [
+     "1.20"
+    ],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 14190,
+  "project_id": "eMBIyoJt",
+  "slug": "betterbookshelves",
+  "downloads": 15906,
+  "team": "GuoZSYt4",
+  "latest_version": "WtHscotm",
+  "source_date": "2023-06-06T21:40:59.675090Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "1.20"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 14190,
+    "source_project": "eMBIyoJt",
+    "source_slug": "betterbookshelves",
+    "source_team": "GuoZSYt4",
+    "source_version": "WtHscotm",
+    "source_version_number": "1.0.0",
+    "source_date": "2023-06-06T21:40:59.675090Z",
+    "source_downloads": 15906,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "n2c5lxAo",
+    "dep_version_number": "0.83.0+1.20",
+    "dep_date": "2023-05-30T13:28:55.019933Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20"
+    ],
+    "dep_formal": [
+     "1.20"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 14742,
+  "project_id": "MCTBnpUz",
+  "slug": "enderdrives",
+  "downloads": 14558,
+  "team": "shxTBDbs",
+  "latest_version": "WNliVGSX",
+  "source_date": "2026-08-07T21:46:49.626402Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "26.1.2"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 14742,
+    "source_project": "MCTBnpUz",
+    "source_slug": "enderdrives",
+    "source_team": "shxTBDbs",
+    "source_version": "WNliVGSX",
+    "source_version_number": "1.5.0",
+    "source_date": "2026-08-07T21:46:49.626402Z",
+    "source_downloads": 14558,
+    "dep_project": "XxWD5pD3",
+    "dep_slug": "ae2",
+    "dep_team": "CqWdb4w5",
+    "dep_version": "pK0VDmDU",
+    "dep_version_number": "26.1.10-beta",
+    "dep_date": "2026-06-16T11:54:12.782800Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "26.1.2"
+    ],
+    "dep_formal": [
+     "26.1.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.1.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 14247,
+  "project_id": "a4dha7eM",
+  "slug": "ochetgenyo",
+  "downloads": 15754,
+  "team": "1gk40TDG",
+  "latest_version": "aMEiNETI",
+  "source_date": "2023-07-01T00:12:53.803230Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "source_formal": [
+   "1.20",
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 14247,
+    "source_project": "a4dha7eM",
+    "source_slug": "ochetgenyo",
+    "source_team": "1gk40TDG",
+    "source_version": "aMEiNETI",
+    "source_version_number": "1.2.0+1.20",
+    "source_date": "2023-07-01T00:12:53.803230Z",
+    "source_downloads": 15754,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "XheZ9iGK",
+    "dep_version_number": "0.86.1+1.20.1",
+    "dep_date": "2023-07-25T14:47:52.646050Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [
+     "1.20"
+    ],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 11897,
+  "project_id": "Rb523tfu",
+  "slug": "perfect-parity-pale-garden-awakens",
+  "downloads": 24763,
+  "team": "ZlmNZmMW",
+  "latest_version": "gN5nJDLL",
+  "source_date": "2025-07-23T15:07:30.728560Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 11897,
+    "source_project": "Rb523tfu",
+    "source_slug": "perfect-parity-pale-garden-awakens",
+    "source_team": "ZlmNZmMW",
+    "source_version": "gN5nJDLL",
+    "source_version_number": "1.3.0",
+    "source_date": "2025-07-23T15:07:30.728560Z",
+    "source_downloads": 24763,
+    "dep_project": "kkmrDlKT",
+    "dep_slug": "terrablender",
+    "dep_team": "bf2Fdtqq",
+    "dep_version": "6e8GCrLb",
+    "dep_version_number": "4.1.0.8",
+    "dep_date": "2025-01-05T04:27:50.603937Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 9969,
+  "project_id": "8O6iJpuJ",
+  "slug": "hoofprint",
+  "downloads": 37382,
+  "team": "NfJMaSaS",
+  "latest_version": "56RNymNK",
+  "source_date": "2026-03-30T05:53:40.742087Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.1",
+   "26.1.1",
+   "26.1.2"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 9969,
+    "source_project": "8O6iJpuJ",
+    "source_slug": "hoofprint",
+    "source_team": "NfJMaSaS",
+    "source_version": "56RNymNK",
+    "source_version_number": "1.3.0+26.1",
+    "source_date": "2026-03-30T05:53:40.742087Z",
+    "source_downloads": 37382,
+    "dep_project": "4KjqhPc9",
+    "dep_slug": "surveyor",
+    "dep_team": "yxiN3YOX",
+    "dep_version": "8bmZazHk",
+    "dep_version_number": "1.2.1+26.1",
+    "dep_date": "2026-03-29T05:38:39.466483Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.1",
+     "26.1.1",
+     "26.1.2"
+    ],
+    "dep_formal": [
+     "26.1.2"
+    ],
+    "missing_formal": [
+     "26.1",
+     "26.1.1"
+    ],
+    "shared_formal": [
+     "26.1.2"
+    ]
+   },
+   {
+    "rank": 9969,
+    "source_project": "8O6iJpuJ",
+    "source_slug": "hoofprint",
+    "source_team": "NfJMaSaS",
+    "source_version": "56RNymNK",
+    "source_version_number": "1.3.0+26.1",
+    "source_date": "2026-03-30T05:53:40.742087Z",
+    "source_downloads": 37382,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "mmmOfXE7",
+    "dep_version_number": "0.144.3+26.1",
+    "dep_date": "2026-03-25T17:09:22.504877Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.1",
+     "26.1.1",
+     "26.1.2"
+    ],
+    "dep_formal": [
+     "26.1"
+    ],
+    "missing_formal": [
+     "26.1.1",
+     "26.1.2"
+    ],
+    "shared_formal": [
+     "26.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 13568,
+  "project_id": "qhId80ii",
+  "slug": "buildcraft-transport",
+  "downloads": 17752,
+  "team": "a2JXW9Ly",
+  "latest_version": "m504ptVz",
+  "source_date": "2025-04-02T02:05:06.248090Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.12.2"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 13568,
+    "source_project": "qhId80ii",
+    "source_slug": "buildcraft-transport",
+    "source_team": "a2JXW9Ly",
+    "source_version": "m504ptVz",
+    "source_version_number": "8.0.0",
+    "source_date": "2025-04-02T02:05:06.248090Z",
+    "source_downloads": 17752,
+    "dep_project": "2YsMgHdw",
+    "dep_slug": "buildcraft-core",
+    "dep_team": "gt5RmxAu",
+    "dep_version": "JogqttJb",
+    "dep_version_number": "8.0.0",
+    "dep_date": "2025-04-02T02:04:41.502307Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.12.2"
+    ],
+    "dep_formal": [
+     "1.12.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.12.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 8071,
+  "project_id": "8kRLmPpH",
+  "slug": "aeronautics-calibrated",
+  "downloads": 61514,
+  "team": "fzHl8Ni2",
+  "latest_version": "78Nl65uk",
+  "source_date": "2026-07-22T20:55:25.605444Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 3,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 8071,
+    "source_project": "8kRLmPpH",
+    "source_slug": "aeronautics-calibrated",
+    "source_team": "fzHl8Ni2",
+    "source_version": "78Nl65uk",
+    "source_version_number": "1.4.0",
+    "source_date": "2026-07-22T20:55:25.605444Z",
+    "source_downloads": 61514,
+    "dep_project": "T9PomCSv",
+    "dep_slug": "sable",
+    "dep_team": "856jGBG5",
+    "dep_version": "hyQUls27",
+    "dep_version_number": "2.0.3+mc1.21.1",
+    "dep_date": "2026-06-17T04:32:50.469591Z",
+    "class": "excluded_no_common_loader"
+   },
+   {
+    "rank": 8071,
+    "source_project": "8kRLmPpH",
+    "source_slug": "aeronautics-calibrated",
+    "source_team": "fzHl8Ni2",
+    "source_version": "78Nl65uk",
+    "source_version_number": "1.4.0",
+    "source_date": "2026-07-22T20:55:25.605444Z",
+    "source_downloads": 61514,
+    "dep_project": "oWaK0Q19",
+    "dep_slug": "create-aeronautics",
+    "dep_team": "G4iGuGLH",
+    "dep_version": "w7zlLnea",
+    "dep_version_number": "1.3.0+mc1.21.1",
+    "dep_date": "2026-06-13T03:13:25.459246Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   },
+   {
+    "rank": 8071,
+    "source_project": "8kRLmPpH",
+    "source_slug": "aeronautics-calibrated",
+    "source_team": "fzHl8Ni2",
+    "source_version": "78Nl65uk",
+    "source_version_number": "1.4.0",
+    "source_date": "2026-07-22T20:55:25.605444Z",
+    "source_downloads": 61514,
+    "dep_project": "LNytGWDc",
+    "dep_slug": "create",
+    "dep_team": "yyROG8qL",
+    "dep_version": "UjX6dr61",
+    "dep_version_number": "6.0.10+mc1.21.1",
+    "dep_date": "2026-04-21T22:20:03.579201Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 8432,
+  "project_id": "ub0jAGhg",
+  "slug": "create-aeronautics-rechiseled-compatibility",
+  "downloads": 56310,
+  "team": "jwLoiFb2",
+  "latest_version": "b6O6XLL6",
+  "source_date": "2026-05-01T19:40:38.799891Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "conflict_total",
+  "edges": [
+   {
+    "rank": 8432,
+    "source_project": "ub0jAGhg",
+    "source_slug": "create-aeronautics-rechiseled-compatibility",
+    "source_team": "jwLoiFb2",
+    "source_version": "b6O6XLL6",
+    "source_version_number": "1.2.2",
+    "source_date": "2026-05-01T19:40:38.799891Z",
+    "source_downloads": 56310,
+    "dep_project": "T9PomCSv",
+    "dep_slug": "sable",
+    "dep_team": "856jGBG5",
+    "dep_version": "ADGYo8vU",
+    "dep_version_number": "1.2.1+mc1.21.1",
+    "dep_date": "2026-04-28T06:33:24.292931Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   },
+   {
+    "rank": 8432,
+    "source_project": "ub0jAGhg",
+    "source_slug": "create-aeronautics-rechiseled-compatibility",
+    "source_team": "jwLoiFb2",
+    "source_version": "b6O6XLL6",
+    "source_version_number": "1.2.2",
+    "source_date": "2026-05-01T19:40:38.799891Z",
+    "source_downloads": 56310,
+    "dep_project": "B0g2vT6l",
+    "dep_slug": "rechiseled",
+    "dep_team": "yhMTJMdP",
+    "dep_version": "U9WvxLmd",
+    "dep_version_number": "1.2.4-neoforge-mc1.21.11",
+    "dep_date": "2026-02-27T21:02:40.008906Z",
+    "class": "conflict_total",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.11"
+    ],
+    "missing_formal": [
+     "1.21.1"
+    ],
+    "shared_formal": []
+   }
+  ]
+ },
+ {
+  "rank": 8988,
+  "project_id": "XKoaSG4i",
+  "slug": "modmenuc",
+  "downloads": 48273,
+  "team": "tpzMDf5N",
+  "latest_version": "ZrYE1Qsv",
+  "source_date": "2026-12-13T09:15:58.787215Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.4"
+  ],
+  "n_exact_required_pins": 3,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 8988,
+    "source_project": "XKoaSG4i",
+    "source_slug": "modmenuc",
+    "source_team": "tpzMDf5N",
+    "source_version": "ZrYE1Qsv",
+    "source_version_number": "4.0+26.4",
+    "source_date": "2026-12-13T09:15:58.787215Z",
+    "source_downloads": 48273,
+    "dep_project": "mOgUt4GM",
+    "dep_slug": "modmenu",
+    "dep_team": "VMz4FpgB",
+    "dep_version": "hlDwy5VJ",
+    "dep_version_number": "22.0.0-rc.1",
+    "dep_date": "2026-12-09T04:56:48.527673Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.4"
+    ],
+    "dep_formal": [
+     "26.4"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.4"
+    ]
+   },
+   {
+    "rank": 8988,
+    "source_project": "XKoaSG4i",
+    "source_slug": "modmenuc",
+    "source_team": "tpzMDf5N",
+    "source_version": "ZrYE1Qsv",
+    "source_version_number": "4.0+26.4",
+    "source_date": "2026-12-13T09:15:58.787215Z",
+    "source_downloads": 48273,
+    "dep_project": "Ha28R6CL",
+    "dep_slug": "fabric-language-kotlin",
+    "dep_team": "tn8Zu9Q7",
+    "dep_version": "5gm6MHc3",
+    "dep_version_number": "1.14.4+kotlin.2.5.0",
+    "dep_date": "2026-12-02T13:36:17.580590Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.4"
+    ],
+    "dep_formal": [
+     "1.14",
+     "1.14.1",
+     "1.14.2",
+     "1.14.3",
+     "1.14.4",
+     "1.15",
+     "1.15.1",
+     "1.15.2",
+     "1.16",
+     "1.16.1",
+     "1.16.2",
+     "1.16.3",
+     "1.16.4",
+     "1.16.5",
+     "1.17",
+     "1.17.1",
+     "1.18",
+     "1.18.1",
+     "1.18.2",
+     "1.19",
+     "1.19.1",
+     "1.19.2",
+     "1.19.3",
+     "1.19.4",
+     "1.20",
+     "1.20.1",
+     "1.20.2",
+     "1.20.3",
+     "1.20.4",
+     "1.20.5",
+     "1.20.6",
+     "1.21",
+     "1.21.1",
+     "1.21.10",
+     "1.21.11",
+     "1.21.2",
+     "1.21.3",
+     "1.21.4",
+     "1.21.5",
+     "1.21.6",
+     "1.21.7",
+     "1.21.8",
+     "1.21.9",
+     "26.1",
+     "26.1.1",
+     "26.1.2",
+     "26.2",
+     "26.3",
+     "26.4",
+     "26.4.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.4"
+    ]
+   },
+   {
+    "rank": 8988,
+    "source_project": "XKoaSG4i",
+    "source_slug": "modmenuc",
+    "source_team": "tpzMDf5N",
+    "source_version": "ZrYE1Qsv",
+    "source_version_number": "4.0+26.4",
+    "source_date": "2026-12-13T09:15:58.787215Z",
+    "source_downloads": 48273,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "QTMtwM7B",
+    "dep_version_number": "0.169.3+26.4",
+    "dep_date": "2026-12-09T13:07:12.407783Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.4"
+    ],
+    "dep_formal": [
+     "26.4"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.4"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 578,
+  "project_id": "4VYO7ir0",
+  "slug": "fabric-seasons-delight-compat",
+  "downloads": 6521036,
+  "team": "7rBfWqaD",
+  "latest_version": "KIzyS8hk",
+  "source_date": "2023-05-11T18:59:38.947284Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "1.19.2",
+   "1.19.3",
+   "1.19.4",
+   "1.20.1",
+   "1.20.2",
+   "1.20.4",
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 578,
+    "source_project": "4VYO7ir0",
+    "source_slug": "fabric-seasons-delight-compat",
+    "source_team": "7rBfWqaD",
+    "source_version": "KIzyS8hk",
+    "source_version_number": "1.0",
+    "source_date": "2023-05-11T18:59:38.947284Z",
+    "source_downloads": 6521036,
+    "dep_project": "KJe6y9Eu",
+    "dep_slug": "fabric-seasons",
+    "dep_team": "qABOlhS9",
+    "dep_version": "rLlocL2I",
+    "dep_version_number": "2.2.1+1.19",
+    "dep_date": "2023-05-31T05:20:52.131834Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.19.2",
+     "1.19.3",
+     "1.19.4",
+     "1.20.1",
+     "1.20.2",
+     "1.20.4",
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.19.2"
+    ],
+    "missing_formal": [
+     "1.19.3",
+     "1.19.4",
+     "1.20.1",
+     "1.20.2",
+     "1.20.4",
+     "1.21.1"
+    ],
+    "shared_formal": [
+     "1.19.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 1838,
+  "project_id": "CaOWby9K",
+  "slug": "cobblemon-myths-and-legends-sidemod",
+  "downloads": 1332816,
+  "team": "4Oxogpdl",
+  "latest_version": "WElbd22F",
+  "source_date": "2026-12-02T12:09:57.181661Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 1838,
+    "source_project": "CaOWby9K",
+    "source_slug": "cobblemon-myths-and-legends-sidemod",
+    "source_team": "4Oxogpdl",
+    "source_version": "WElbd22F",
+    "source_version_number": "2.0.0",
+    "source_date": "2026-12-02T12:09:57.181661Z",
+    "source_downloads": 1332816,
+    "dep_project": "MdwFAVRL",
+    "dep_slug": "cobblemon",
+    "dep_team": "tbD5PVl4",
+    "dep_version": "vm5zUZAg",
+    "dep_version_number": "1.5.2",
+    "dep_date": "2024-05-27T06:09:33.519454Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 5647,
+  "project_id": "L45eoNGD",
+  "slug": "vesture",
+  "downloads": 136436,
+  "team": "ggj53QIM",
+  "latest_version": "9tJBN0IE",
+  "source_date": "2026-12-05T19:15:43.236608Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric",
+   "forge",
+   "neoforge",
+   "quilt"
+  ],
+  "source_formal": [
+   "1.21.2"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 5647,
+    "source_project": "L45eoNGD",
+    "source_slug": "vesture",
+    "source_team": "ggj53QIM",
+    "source_version": "9tJBN0IE",
+    "source_version_number": "1.7.0+mod",
+    "source_date": "2026-12-05T19:15:43.236608Z",
+    "source_downloads": 136436,
+    "dep_project": "ZS3lIxKu",
+    "dep_slug": "data_api",
+    "dep_team": "mAPrQcd8",
+    "dep_version": "bnGi6FWa",
+    "dep_version_number": "1.7.1+mod",
+    "dep_date": "2024-11-13T20:20:39.876460Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric",
+     "forge",
+     "neoforge",
+     "quilt"
+    ],
+    "source_formal": [
+     "1.21.2"
+    ],
+    "dep_formal": [
+     "1.21.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 13210,
+  "project_id": "hV76uW7M",
+  "slug": "stratospherical-expansion",
+  "downloads": 18950,
+  "team": "yDbnKclP",
+  "latest_version": "nH0hSjEb",
+  "source_date": "2023-07-14T18:15:41.920999Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.20",
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 13210,
+    "source_project": "hV76uW7M",
+    "source_slug": "stratospherical-expansion",
+    "source_team": "yDbnKclP",
+    "source_version": "nH0hSjEb",
+    "source_version_number": "0.3.1",
+    "source_date": "2023-07-14T18:15:41.920999Z",
+    "source_downloads": 18950,
+    "dep_project": "kkmrDlKT",
+    "dep_slug": "terrablender",
+    "dep_team": "bf2Fdtqq",
+    "dep_version": "f0r1SsWG",
+    "dep_version_number": "3.0.0.169",
+    "dep_date": "2023-07-16T10:54:51.514085Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [
+     "1.20"
+    ],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 7948,
+  "project_id": "bY4q13Xr",
+  "slug": "deeper-and-darker-spellbooks",
+  "downloads": 63463,
+  "team": "vvCj0AAZ",
+  "latest_version": "CtfadGQa",
+  "source_date": "2026-10-25T06:44:16.224241Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 7948,
+    "source_project": "bY4q13Xr",
+    "source_slug": "deeper-and-darker-spellbooks",
+    "source_team": "vvCj0AAZ",
+    "source_version": "CtfadGQa",
+    "source_version_number": "1.4.0-1.20.1",
+    "source_date": "2026-10-25T06:44:16.224241Z",
+    "source_downloads": 63463,
+    "dep_project": "fnAffV0n",
+    "dep_slug": "deeperdarker",
+    "dep_team": "YFnVO00Q",
+    "dep_version": "e2oirgc2",
+    "dep_version_number": "1.3.3-forge+1.20.1",
+    "dep_date": "2024-11-16T11:56:50.787713Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   },
+   {
+    "rank": 7948,
+    "source_project": "bY4q13Xr",
+    "source_slug": "deeper-and-darker-spellbooks",
+    "source_team": "vvCj0AAZ",
+    "source_version": "CtfadGQa",
+    "source_version_number": "1.4.0-1.20.1",
+    "source_date": "2026-10-25T06:44:16.224241Z",
+    "source_downloads": 63463,
+    "dep_project": "s4OWxYQQ",
+    "dep_slug": "irons-spells-n-spellbooks",
+    "dep_team": "Xd22h5Rp",
+    "dep_version": "EYI4XI6n",
+    "dep_version_number": "1.20.1-3.15.1",
+    "dep_date": "2026-01-30T19:41:57.774487Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 9924,
+  "project_id": "nuvrbzBD",
+  "slug": "fabric-tree-chopper",
+  "downloads": 37793,
+  "team": "czCNgkpH",
+  "latest_version": "flXlFz9A",
+  "source_date": "2022-10-12T09:24:42.139431Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "source_formal": [
+   "1.19.2"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 9924,
+    "source_project": "nuvrbzBD",
+    "source_slug": "fabric-tree-chopper",
+    "source_team": "czCNgkpH",
+    "source_version": "flXlFz9A",
+    "source_version_number": "0.8.10",
+    "source_date": "2022-10-12T09:24:42.139431Z",
+    "source_downloads": 37793,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "hfsU4hXq",
+    "dep_version_number": "0.76.0+1.19.2",
+    "dep_date": "2023-03-15T13:53:44.858507Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.19.2"
+    ],
+    "dep_formal": [
+     "1.19.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.19.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 2002,
+  "project_id": "Ccho67RI",
+  "slug": "advancements-search",
+  "downloads": 1135678,
+  "team": "mRAgONMq",
+  "latest_version": "UMfdMMsH",
+  "source_date": "2026-12-08T22:36:22.501504Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.4",
+   "26.4.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "conflict_total",
+  "edges": [
+   {
+    "rank": 2002,
+    "source_project": "Ccho67RI",
+    "source_slug": "advancements-search",
+    "source_team": "mRAgONMq",
+    "source_version": "UMfdMMsH",
+    "source_version_number": "1.3.1",
+    "source_date": "2026-12-08T22:36:22.501504Z",
+    "source_downloads": 1135678,
+    "dep_project": "Ha28R6CL",
+    "dep_slug": "fabric-language-kotlin",
+    "dep_team": "tn8Zu9Q7",
+    "dep_version": "Pd0xrHCw",
+    "dep_version_number": "1.13.12+kotlin.2.4.0",
+    "dep_date": "2026-06-03T10:40:44.954667Z",
+    "class": "conflict_total",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.4",
+     "26.4.1"
+    ],
+    "dep_formal": [
+     "1.14",
+     "1.14.1",
+     "1.14.2",
+     "1.14.3",
+     "1.14.4",
+     "1.15",
+     "1.15.1",
+     "1.15.2",
+     "1.16",
+     "1.16.1",
+     "1.16.2",
+     "1.16.3",
+     "1.16.4",
+     "1.16.5",
+     "1.17",
+     "1.17.1",
+     "1.18",
+     "1.18.1",
+     "1.18.2",
+     "1.19",
+     "1.19.1",
+     "1.19.2",
+     "1.19.3",
+     "1.19.4",
+     "1.20",
+     "1.20.1",
+     "1.20.2",
+     "1.20.3",
+     "1.20.4",
+     "1.20.5",
+     "1.20.6",
+     "1.21",
+     "1.21.1",
+     "1.21.10",
+     "1.21.11",
+     "1.21.2",
+     "1.21.3",
+     "1.21.4",
+     "1.21.5",
+     "1.21.6",
+     "1.21.7",
+     "1.21.8",
+     "1.21.9",
+     "26.1",
+     "26.1.1",
+     "26.1.2",
+     "26.2"
+    ],
+    "missing_formal": [
+     "26.4",
+     "26.4.1"
+    ],
+    "shared_formal": []
+   }
+  ]
+ },
+ {
+  "rank": 12807,
+  "project_id": "Zi15pXgt",
+  "slug": "ctov-immersive-engineering-compat",
+  "downloads": 20331,
+  "team": "zTTDkUni",
+  "latest_version": "6zcErTq1",
+  "source_date": "2023-06-22T03:27:22.943633Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge",
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.20",
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 12807,
+    "source_project": "Zi15pXgt",
+    "source_slug": "ctov-immersive-engineering-compat",
+    "source_team": "zTTDkUni",
+    "source_version": "6zcErTq1",
+    "source_version_number": "2.0+mod",
+    "source_date": "2023-06-22T03:27:22.943633Z",
+    "source_downloads": 20331,
+    "dep_project": "fgmhI8kH",
+    "dep_slug": "ct-overhaul-village",
+    "dep_team": "Zs08w8wX",
+    "dep_version": "f51MDpat",
+    "dep_version_number": "3.3.3",
+    "dep_date": "2023-07-31T10:13:24.200383Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge",
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20",
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 3058,
+  "project_id": "UElGbpna",
+  "slug": "archipelago-additions",
+  "downloads": 513702,
+  "team": "87CLM0Lc",
+  "latest_version": "OCfZSVmc",
+  "source_date": "2026-06-09T20:16:23.910757Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.18.2"
+  ],
+  "n_exact_required_pins": 3,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 3058,
+    "source_project": "UElGbpna",
+    "source_slug": "archipelago-additions",
+    "source_team": "87CLM0Lc",
+    "source_version": "OCfZSVmc",
+    "source_version_number": "2.5.5-1.18.2",
+    "source_date": "2026-06-09T20:16:23.910757Z",
+    "source_downloads": 513702,
+    "dep_project": "EsxkZ8QD",
+    "dep_slug": "isle-of-berk-addons",
+    "dep_team": "ynppiEa4",
+    "dep_version": "RXLJLSVS",
+    "dep_version_number": "1.1d",
+    "dep_date": "2023-12-01T23:21:14.339643Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.18.2"
+    ],
+    "dep_formal": [
+     "1.18.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.18.2"
+    ]
+   },
+   {
+    "rank": 3058,
+    "source_project": "UElGbpna",
+    "source_slug": "archipelago-additions",
+    "source_team": "87CLM0Lc",
+    "source_version": "OCfZSVmc",
+    "source_version_number": "2.5.5-1.18.2",
+    "source_date": "2026-06-09T20:16:23.910757Z",
+    "source_downloads": 513702,
+    "dep_project": "o14djL4t",
+    "dep_slug": "isle-of-berk",
+    "dep_team": "CqIQTxvm",
+    "dep_version": "hULU5MTd",
+    "dep_version_number": "1.2.0",
+    "dep_date": "2023-08-31T14:35:38.327477Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.18.2"
+    ],
+    "dep_formal": [
+     "1.18.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.18.2"
+    ]
+   },
+   {
+    "rank": 3058,
+    "source_project": "UElGbpna",
+    "source_slug": "archipelago-additions",
+    "source_team": "87CLM0Lc",
+    "source_version": "OCfZSVmc",
+    "source_version_number": "2.5.5-1.18.2",
+    "source_date": "2026-06-09T20:16:23.910757Z",
+    "source_downloads": 513702,
+    "dep_project": "XepXTAL4",
+    "dep_slug": "isle-of-berk-variant-loader",
+    "dep_team": "Cgeb7AGA",
+    "dep_version": "VGQVG1cV",
+    "dep_version_number": "2.6.4",
+    "dep_date": "2026-07-16T16:43:38.693352Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.18.2"
+    ],
+    "dep_formal": [
+     "1.18.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.18.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 7440,
+  "project_id": "3cLfTqiM",
+  "slug": "touhou-origins",
+  "downloads": 73422,
+  "team": "uv9pgjtd",
+  "latest_version": "bEfVDlWN",
+  "source_date": "2024-04-16T23:35:12.114667Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "1.20.2"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 7440,
+    "source_project": "3cLfTqiM",
+    "source_slug": "touhou-origins",
+    "source_team": "uv9pgjtd",
+    "source_version": "bEfVDlWN",
+    "source_version_number": "2.0.2+1.20.2",
+    "source_date": "2024-04-16T23:35:12.114667Z",
+    "source_downloads": 73422,
+    "dep_project": "3BeIrqZR",
+    "dep_slug": "origins",
+    "dep_team": "X4UpzJKe",
+    "dep_version": "rx79pal8",
+    "dep_version_number": "1.12.3",
+    "dep_date": "2024-01-11T16:37:13.657469Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20.2"
+    ],
+    "dep_formal": [
+     "1.20.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 10161,
+  "project_id": "fKg52xy8",
+  "slug": "god-damn-repackager",
+  "downloads": 35699,
+  "team": "QUQAg7Ub",
+  "latest_version": "8f1kQfJz",
+  "source_date": "2026-08-13T04:05:52.205473Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 10161,
+    "source_project": "fKg52xy8",
+    "source_slug": "god-damn-repackager",
+    "source_team": "QUQAg7Ub",
+    "source_version": "8f1kQfJz",
+    "source_version_number": "0.5.1-neoforge-alpha",
+    "source_date": "2026-08-13T04:05:52.205473Z",
+    "source_downloads": 35699,
+    "dep_project": "LNytGWDc",
+    "dep_slug": "create",
+    "dep_team": "yyROG8qL",
+    "dep_version": "UjX6dr61",
+    "dep_version_number": "6.0.10+mc1.21.1",
+    "dep_date": "2026-04-21T22:20:03.579201Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 1074,
+  "project_id": "JrIYhb1P",
+  "slug": "cosmetic-armor",
+  "downloads": 2940272,
+  "team": "lI5onf8j",
+  "latest_version": "wPdj2uLD",
+  "source_date": "2023-07-16T01:03:42.661375Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric",
+   "quilt"
+  ],
+  "source_formal": [
+   "1.20",
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "conflict_partial",
+  "edges": [
+   {
+    "rank": 1074,
+    "source_project": "JrIYhb1P",
+    "source_slug": "cosmetic-armor",
+    "source_team": "lI5onf8j",
+    "source_version": "wPdj2uLD",
+    "source_version_number": "1.6.0",
+    "source_date": "2023-07-16T01:03:42.661375Z",
+    "source_downloads": 2940272,
+    "dep_project": "5aaWibi9",
+    "dep_slug": "trinkets",
+    "dep_team": "F0xlmrbH",
+    "dep_version": "e563ycts",
+    "dep_version_number": "3.7.1",
+    "dep_date": "2023-07-22T01:20:47.934095Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric",
+     "quilt"
+    ],
+    "source_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20",
+     "1.20.1"
+    ]
+   },
+   {
+    "rank": 1074,
+    "source_project": "JrIYhb1P",
+    "source_slug": "cosmetic-armor",
+    "source_team": "lI5onf8j",
+    "source_version": "wPdj2uLD",
+    "source_version_number": "1.6.0",
+    "source_date": "2023-07-16T01:03:42.661375Z",
+    "source_downloads": 2940272,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "XheZ9iGK",
+    "dep_version_number": "0.86.1+1.20.1",
+    "dep_date": "2023-07-25T14:47:52.646050Z",
+    "class": "conflict_partial",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.20",
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [
+     "1.20"
+    ],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 8563,
+  "project_id": "oTFKxlNK",
+  "slug": "cheds-realism-mod",
+  "downloads": 54345,
+  "team": "jBk7bokT",
+  "latest_version": "5vzS6DuL",
+  "source_date": "2026-11-03T06:38:21.345377Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.1.2"
+  ],
+  "n_exact_required_pins": 3,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 8563,
+    "source_project": "oTFKxlNK",
+    "source_slug": "cheds-realism-mod",
+    "source_team": "jBk7bokT",
+    "source_version": "5vzS6DuL",
+    "source_version_number": "1.9",
+    "source_date": "2026-11-03T06:38:21.345377Z",
+    "source_downloads": 54345,
+    "dep_project": "codAaoxh",
+    "dep_slug": "midnightlib",
+    "dep_team": "ANsuWAaP",
+    "dep_version": "B2yvJDvr",
+    "dep_version_number": "1.10.0+26.1-fabric",
+    "dep_date": "2026-10-14T22:49:52.996664Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.1.2"
+    ],
+    "dep_formal": [
+     "26.1",
+     "26.1.1",
+     "26.1.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.1.2"
+    ]
+   },
+   {
+    "rank": 8563,
+    "source_project": "oTFKxlNK",
+    "source_slug": "cheds-realism-mod",
+    "source_team": "jBk7bokT",
+    "source_version": "5vzS6DuL",
+    "source_version_number": "1.9",
+    "source_date": "2026-11-03T06:38:21.345377Z",
+    "source_downloads": 54345,
+    "dep_project": "hMUDnsvP",
+    "dep_slug": "cheds-realism-ctm",
+    "dep_team": "anIpoFSh",
+    "dep_version": "UbcfOwNZ",
+    "dep_version_number": "1.3",
+    "dep_date": "2025-12-01T02:26:54.410670Z",
+    "class": "excluded_dep_not_mod"
+   },
+   {
+    "rank": 8563,
+    "source_project": "oTFKxlNK",
+    "source_slug": "cheds-realism-mod",
+    "source_team": "jBk7bokT",
+    "source_version": "5vzS6DuL",
+    "source_version_number": "1.9",
+    "source_date": "2026-11-03T06:38:21.345377Z",
+    "source_downloads": 54345,
+    "dep_project": "3IuO68q1",
+    "dep_slug": "puzzle",
+    "dep_team": "7knsrjtq",
+    "dep_version": "M6In6JRO",
+    "dep_version_number": "2.3.1+26.1-fabric",
+    "dep_date": "2026-03-25T19:36:57.013834Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.1.2"
+    ],
+    "dep_formal": [
+     "26.1",
+     "26.1.1",
+     "26.1.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.1.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 6532,
+  "project_id": "cQIJ55ax",
+  "slug": "cobblemon-riders-call",
+  "downloads": 98413,
+  "team": "jGWxJKaB",
+  "latest_version": "X4pNhsS7",
+  "source_date": "2026-11-14T11:12:21.432305Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 6532,
+    "source_project": "cQIJ55ax",
+    "source_slug": "cobblemon-riders-call",
+    "source_team": "jGWxJKaB",
+    "source_version": "X4pNhsS7",
+    "source_version_number": "1.1.4+1.21.1",
+    "source_date": "2026-11-14T11:12:21.432305Z",
+    "source_downloads": 98413,
+    "dep_project": "MdwFAVRL",
+    "dep_slug": "cobblemon",
+    "dep_team": "tbD5PVl4",
+    "dep_version": "kF7CvxTo",
+    "dep_version_number": "1.7.3",
+    "dep_date": "2026-01-31T01:14:51.955679Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 4686,
+  "project_id": "lDYpnxit",
+  "slug": "drive-by-wiretypewriter",
+  "downloads": 207351,
+  "team": "90PCJj6M",
+  "latest_version": "Zu7emlh1",
+  "source_date": "2026-09-15T16:24:14.708542Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "neoforge"
+  ],
+  "source_formal": [
+   "1.21.1"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 4686,
+    "source_project": "lDYpnxit",
+    "source_slug": "drive-by-wiretypewriter",
+    "source_team": "90PCJj6M",
+    "source_version": "Zu7emlh1",
+    "source_version_number": "1.2.0",
+    "source_date": "2026-09-15T16:24:14.708542Z",
+    "source_downloads": 207351,
+    "dep_project": "KsqvI0hD",
+    "dep_slug": "drive-by-wire-sable",
+    "dep_team": "fJxehGcs",
+    "dep_version": "RjtgTIzm",
+    "dep_version_number": "0.2.9",
+    "dep_date": "2026-05-17T08:07:06.303177Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   },
+   {
+    "rank": 4686,
+    "source_project": "lDYpnxit",
+    "source_slug": "drive-by-wiretypewriter",
+    "source_team": "90PCJj6M",
+    "source_version": "Zu7emlh1",
+    "source_version_number": "1.2.0",
+    "source_date": "2026-09-15T16:24:14.708542Z",
+    "source_downloads": 207351,
+    "dep_project": "oWaK0Q19",
+    "dep_slug": "create-aeronautics",
+    "dep_team": "G4iGuGLH",
+    "dep_version": "1sv6OtSz",
+    "dep_version_number": "1.1.3+mc1.21.1",
+    "dep_date": "2026-04-22T05:23:19.448444Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "neoforge"
+    ],
+    "source_formal": [
+     "1.21.1"
+    ],
+    "dep_formal": [
+     "1.21.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.21.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 13668,
+  "project_id": "KkxAa5Ed",
+  "slug": "wingsoffreedom",
+  "downloads": 17423,
+  "team": "KeETnCX8",
+  "latest_version": "4a3MXNUD",
+  "source_date": "2023-06-23T20:54:12.094336Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.16.5"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 13668,
+    "source_project": "KkxAa5Ed",
+    "source_slug": "wingsoffreedom",
+    "source_team": "KeETnCX8",
+    "source_version": "4a3MXNUD",
+    "source_version_number": "1.16.5-1.2.3.0",
+    "source_date": "2023-06-23T20:54:12.094336Z",
+    "source_downloads": 17423,
+    "dep_project": "Ib1hetHL",
+    "dep_slug": "lyonheart",
+    "dep_team": "Uf1d5wAB",
+    "dep_version": "f58NFPmP",
+    "dep_version_number": "1.16.5-1.1.2.0",
+    "dep_date": "2023-06-23T20:52:34.243694Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.16.5"
+    ],
+    "dep_formal": [
+     "1.16.5"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.16.5"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 10522,
+  "project_id": "HPV4V5CV",
+  "slug": "overlord",
+  "downloads": 32871,
+  "team": "2BsEWcOz",
+  "latest_version": "3yAptuXx",
+  "source_date": "2022-11-29T17:11:48.236327Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.19.2"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 10522,
+    "source_project": "HPV4V5CV",
+    "source_slug": "overlord",
+    "source_team": "2BsEWcOz",
+    "source_version": "3yAptuXx",
+    "source_version_number": "3.2.3+1.19.2",
+    "source_date": "2022-11-29T17:11:48.236327Z",
+    "source_downloads": 32871,
+    "dep_project": "ING0LAPF",
+    "dep_slug": "fireplace-lib",
+    "dep_team": "OouKxDIG",
+    "dep_version": "nCsLahrm",
+    "dep_version_number": "7.0.3+1.19.2",
+    "dep_date": "2022-11-17T02:19:19.496941Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.19.2"
+    ],
+    "dep_formal": [
+     "1.19.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.19.2"
+    ]
+   },
+   {
+    "rank": 10522,
+    "source_project": "HPV4V5CV",
+    "source_slug": "overlord",
+    "source_team": "2BsEWcOz",
+    "source_version": "3yAptuXx",
+    "source_version_number": "3.2.3+1.19.2",
+    "source_date": "2022-11-29T17:11:48.236327Z",
+    "source_downloads": 32871,
+    "dep_project": "RAXqYPH1",
+    "dep_slug": "annotated-di",
+    "dep_team": "8IBtc2ye",
+    "dep_version": "LN55K42e",
+    "dep_version_number": "4.0.3+1.19.2",
+    "dep_date": "2023-04-16T09:01:08.507741Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.19.2"
+    ],
+    "dep_formal": [
+     "1.19.2"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.19.2"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 7791,
+  "project_id": "nkRO5AVS",
+  "slug": "clangor",
+  "downloads": 66711,
+  "team": "B3LZ04gI",
+  "latest_version": "vHb5AY7a",
+  "source_date": "2026-12-23T09:37:06.491332Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "fabric"
+  ],
+  "source_formal": [
+   "26.4",
+   "26.4.1"
+  ],
+  "n_exact_required_pins": 2,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 7791,
+    "source_project": "nkRO5AVS",
+    "source_slug": "clangor",
+    "source_team": "B3LZ04gI",
+    "source_version": "vHb5AY7a",
+    "source_version_number": "2.1.4",
+    "source_date": "2026-12-23T09:37:06.491332Z",
+    "source_downloads": 66711,
+    "dep_project": "1eAoo2KR",
+    "dep_slug": "yacl",
+    "dep_team": "Nwpe87D0",
+    "dep_version": "f3Fh91cl",
+    "dep_version_number": "3.9.12+26.4-fabric",
+    "dep_date": "2026-12-09T02:14:44.801281Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.4",
+     "26.4.1"
+    ],
+    "dep_formal": [
+     "26.4",
+     "26.4.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.4",
+     "26.4.1"
+    ]
+   },
+   {
+    "rank": 7791,
+    "source_project": "nkRO5AVS",
+    "source_slug": "clangor",
+    "source_team": "B3LZ04gI",
+    "source_version": "vHb5AY7a",
+    "source_version_number": "2.1.4",
+    "source_date": "2026-12-23T09:37:06.491332Z",
+    "source_downloads": 66711,
+    "dep_project": "P7dR8mSH",
+    "dep_slug": "fabric-api",
+    "dep_team": "BZoBsPo6",
+    "dep_version": "PBs6hru1",
+    "dep_version_number": "0.170.1+26.4.1",
+    "dep_date": "2026-12-22T14:27:32.620610Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "fabric"
+    ],
+    "source_formal": [
+     "26.4",
+     "26.4.1"
+    ],
+    "dep_formal": [
+     "26.4",
+     "26.4.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "26.4",
+     "26.4.1"
+    ]
+   }
+  ]
+ },
+ {
+  "rank": 5666,
+  "project_id": "bbvmpeoh",
+  "slug": "knifes-pack-from-cs2",
+  "downloads": 135662,
+  "team": "6Vb8AZ3i",
+  "latest_version": "leSJKpkp",
+  "source_date": "2026-08-17T19:55:57.603515Z",
+  "source_status": "listed",
+  "source_loaders": [
+   "forge"
+  ],
+  "source_formal": [
+   "1.20.1"
+  ],
+  "n_exact_required_pins": 1,
+  "project_class": "eligible_no_conflict",
+  "edges": [
+   {
+    "rank": 5666,
+    "source_project": "bbvmpeoh",
+    "source_slug": "knifes-pack-from-cs2",
+    "source_team": "6Vb8AZ3i",
+    "source_version": "leSJKpkp",
+    "source_version_number": "0.2.1",
+    "source_date": "2026-08-17T19:55:57.603515Z",
+    "source_downloads": 135662,
+    "dep_project": "AiwNM9O0",
+    "dep_slug": "lr-tactical",
+    "dep_team": "e1QXYtR7",
+    "dep_version": "wMn7gapK",
+    "dep_version_number": "0.3.0",
+    "dep_date": "2025-07-10T03:51:53.508005Z",
+    "class": "eligible_no_conflict",
+    "common_loaders": [
+     "forge"
+    ],
+    "source_formal": [
+     "1.20.1"
+    ],
+    "dep_formal": [
+     "1.20.1"
+    ],
+    "missing_formal": [],
+    "shared_formal": [
+     "1.20.1"
+    ]
+   }
+  ]
+ }
+]
